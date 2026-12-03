@@ -249,6 +249,26 @@ footer .cols{grid-template-columns:1fr}
 .faixa .it .mais{position:static;max-height:none;opacity:1;padding:0;background:none;border:0;box-shadow:none;pointer-events:auto;overflow:visible}
 .faixa .it:hover .mais,.faixa .it:focus-visible .mais{padding:0;box-shadow:none;border-bottom-width:0}
 .faixa .it .mais p{margin-top:.9rem}}
+
+/* clientes */
+.clientes{background:#fff;--g:clamp(1.5rem,3vw,3rem)}
+.clientes .topo{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:clamp(2.2rem,4vw,3.5rem)}
+.setas{display:flex;gap:.7rem}
+.seta{width:54px;height:54px;border:1px solid var(--linha);background:#fff;border-radius:50%;cursor:pointer;color:var(--floresta);display:grid;place-items:center;transition:background .25s,color .25s,border-color .25s}
+.seta:hover{background:var(--floresta);color:#fff;border-color:var(--floresta)}
+.trilho{display:flex;gap:var(--g);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.trilho::-webkit-scrollbar{display:none}
+.cli{flex:0 0 calc((100% - var(--g)*2)/3);scroll-snap-align:start;position:relative;border-top:1px solid var(--linha);padding-top:2rem}
+.cli::before{content:"";position:absolute;left:0;top:-1px;width:0;height:2px;background:var(--bege);transition:width .4s}
+.cli:hover::before{width:64px}
+.cli .logo{height:100px;display:flex;align-items:center;margin-bottom:1.5rem}
+.cli .logo i{display:block;flex:none;width:calc(var(--w)*.95px);height:calc(var(--h)*.95px);background:url(1796327434515_image.png) no-repeat;background-size:calc(1363*.95px) auto;background-position:calc(var(--x)*-.95px) calc(var(--y)*-.95px);border-radius:4px}
+.cli h3{font-size:1.4rem;margin-bottom:.5rem}
+.cli p{color:var(--suave);font-size:1rem}
+.prog{margin-top:2.2rem;height:2px;background:var(--linha)}
+.prog span{display:block;height:100%;width:30%;background:var(--bege);transition:margin .3s}
+@media (max-width:980px){.cli{flex-basis:calc((100% - var(--g))/2)}}
+@media (max-width:620px){.cli{flex-basis:82%}.seta{width:46px;height:46px}}
 </style>
 </head>
 <body>
@@ -373,6 +393,22 @@ footer .cols{grid-template-columns:1fr}
 </div>
 </div>
 </section>
+<section id="clientes" class="clientes" aria-label="Clientes">
+<div class="wrap">
+<div class="topo">
+<div class="cab" style="margin:0"><h2>Empresas que contam com a NEXUS</h2><p>Negócios de diferentes setores e portes que confiam sua estratégia, seus tributos e suas finanças à nossa equipe.</p></div>
+<div class="setas"><button type="button" class="seta" id="cli-ant" aria-label="Anterior"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="seta" id="cli-prox" aria-label="Próximo"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</div>
+<div class="trilho" id="cli-trilho" tabindex="0" aria-label="Lista de clientes">
+<article class="cli"><div class="logo"><i role="img" aria-label="Logo Industrilas" style="--x:50;--y:48;--w:212;--h:60"></i></div><h3>Industrilas</h3><p>Empresa sueca presente em mais de 10 países.</p></article>
+<article class="cli"><div class="logo"><i role="img" aria-label="Logo SCC Comercial" style="--x:30;--y:138;--w:252;--h:62"></i></div><h3>SCC Comercial</h3><p>Com mais de 20 anos de mercado.</p></article>
+<article class="cli"><div class="logo"><i role="img" aria-label="Logo Ebema Caminhões" style="--x:38;--y:230;--w:238;--h:70"></i></div><h3>Ebema Caminhões</h3><p>Uma das maiores no segmento no sul do país.</p></article>
+<article class="cli"><div class="logo"><i role="img" aria-label="Logo William Equipamentos" style="--x:26;--y:319;--w:270;--h:78"></i></div><h3>William Equipamentos</h3><p>Empresa pioneira no ramo, com mais de 27 anos de mercado.</p></article>
+<article class="cli"><div class="logo"><i role="img" aria-label="Logo Grupo Ulguim" style="--x:44;--y:418;--w:226;--h:68"></i></div><h3>Grupo Ulguim</h3><p>Líder de mercado no segmento.</p></article>
+</div>
+<div class="prog" aria-hidden="true"><span id="cli-prog"></span></div>
+</div>
+</section>
 <section id="contato" class="contato">
 <img class="bg" src="https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&fit=crop&w=1800&q=80" alt="" loading="lazy">
 <div class="wrap dupla">
@@ -451,6 +487,16 @@ function go(i){b.forEach(function(x,k){x.classList.toggle("on",k==i);x.setAttrib
 b.forEach(function(x,i){x.setAttribute("role","tab");x.addEventListener("mouseenter",function(){if(matchMedia("(hover:hover)").matches)go(i)});x.addEventListener("click",function(){go(i)});x.addEventListener("focus",function(){go(i)})});})();
 
 document.querySelectorAll(".faixa .it").forEach(function(a){a.addEventListener("click",function(){var s=document.querySelectorAll(".srv")[a.dataset.s];if(s)s.click()})});
+
+(function(){var tr=document.getElementById("cli-trilho");if(!tr)return;var pg=document.getElementById("cli-prog"),hov=false;
+function passo(){var c=tr.querySelector(".cli");return c.getBoundingClientRect().width+parseFloat(getComputedStyle(tr).columnGap||getComputedStyle(tr).gap||0)}
+function prox(){if(tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4)tr.scrollTo({left:0});else tr.scrollBy({left:passo()})}
+function ant(){if(tr.scrollLeft<=4)tr.scrollTo({left:tr.scrollWidth});else tr.scrollBy({left:-passo()})}
+document.getElementById("cli-prox").addEventListener("click",prox);document.getElementById("cli-ant").addEventListener("click",ant);
+function prog(){var m=tr.scrollWidth-tr.clientWidth,w=tr.clientWidth/tr.scrollWidth*100;pg.style.width=w+"%";pg.style.marginLeft=(m>0?tr.scrollLeft/m*(100-w):0)+"%"}
+tr.addEventListener("scroll",prog,{passive:true});window.addEventListener("resize",prog);prog();
+tr.addEventListener("mouseenter",function(){hov=true});tr.addEventListener("mouseleave",function(){hov=false});tr.addEventListener("focusin",function(){hov=true});tr.addEventListener("focusout",function(){hov=false});
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(function(){if(!hov&&!document.hidden)prox()},4500);})();
 </script>
 </body>
 </html>
