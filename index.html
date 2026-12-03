@@ -5,121 +5,169 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NEXUS Inteligência de Negócios | Consultoria e assessoria empresarial em Pinhais, PR</title>
 <meta name="description" content="Consultoria e assessoria empresarial: planejamento tributário, recuperação tributária, controladoria, gestão financeira, estratégia e governança. Atendemos empresas de micro a grande porte.">
-<meta name="theme-color" content="#175a57">
+<meta name="theme-color" content="#10413f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--teal:#175a57;--teal-esc:#10413f;--menta:#f0ffea;--bege:#b29e84;--branco:#fff;--texto:#1d3b39;--suave:#52716e;--linha:#d5e6d6;
+:root{--teal:#175a57;--teal-esc:#10413f;--teal-fundo:#0b2f2d;--menta:#f0ffea;--bege:#b29e84;--bege-claro:#d9c9ad;--texto:#1d3b39;--suave:#52716e;--linha:#d5e6d6;
 --sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{font-family:var(--sans);font-size:1.0625rem;line-height:1.65;color:var(--texto);background:var(--branco);-webkit-font-smoothing:antialiased}
+body{font-family:var(--sans);font-size:1.0625rem;line-height:1.65;color:var(--texto);background:#fff;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--bege);outline-offset:3px;border-radius:2px}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--bege);outline-offset:3px;border-radius:4px}
 .wrap{width:min(1180px,100% - 3rem);margin-inline:auto}
-h1,h2,h3{font-weight:700;color:var(--teal);line-height:1.08;letter-spacing:-.02em}
-h1{font-size:clamp(2.5rem,6vw,5rem);color:#fff}
-h2{font-size:clamp(2rem,4vw,3.25rem)}
-h3{font-size:1.35rem;line-height:1.2;letter-spacing:-.01em}
+h1,h2,h3{font-weight:700;color:var(--teal);line-height:1.1;letter-spacing:-.02em}
+h1{font-size:clamp(2.5rem,5.4vw,4.6rem);color:#fff}
+h2{font-size:clamp(2rem,3.8vw,3.1rem)}
+h3{font-size:1.3rem;line-height:1.25;letter-spacing:-.01em}
 p{max-width:62ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.8rem 1.7rem;font:600 1rem/1 var(--sans);text-decoration:none;border:2px solid var(--bege);border-radius:4px;transition:background .2s,color .2s,border-color .2s}
-.btn-bege{background:var(--bege);color:var(--teal-esc)}
-.btn-bege:hover{background:#c4b399;border-color:#c4b399}
-.btn-linha{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
-.btn-linha:hover{background:#fff;color:var(--teal)}
-.btn-teal{background:var(--teal);color:#fff;border-color:var(--teal)}
-.btn-teal:hover{background:var(--teal-esc);border-color:var(--teal-esc)}
-.btn-white{background:#fff;color:var(--teal);border-color:#fff}
-.btn-white:hover{background:var(--menta);border-color:var(--menta)}
-.btn-white-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
-.btn-white-line:hover{background:#fff;color:var(--teal)}
-header{position:sticky;top:0;z-index:20;background:var(--teal);color:#fff}
-.bar{display:flex;align-items:center;justify-content:space-between;min-height:84px;gap:1.5rem}
+.grad{background:linear-gradient(100deg,var(--bege-claro),var(--bege));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pill{display:inline-block;padding:.45rem 1rem;border:1px solid rgba(178,158,132,.55);background:rgba(178,158,132,.12);color:var(--bege-claro);border-radius:999px;font-size:.85rem;font-weight:600;letter-spacing:.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:54px;padding:.8rem 1.8rem;font:600 1rem/1 var(--sans);text-decoration:none;border:1.5px solid transparent;border-radius:10px;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s,border-color .2s}
+.btn-bege{background:linear-gradient(135deg,var(--bege-claro),var(--bege));color:var(--teal-fundo);box-shadow:0 10px 28px rgba(178,158,132,.28)}
+.btn-bege:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(178,158,132,.4)}
+.btn-escuro{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.18)}
+.btn-escuro:hover{background:rgba(255,255,255,.14)}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-teal:hover{background:var(--teal-esc)}
+/* cabeçalho */
+header{position:sticky;top:0;z-index:30;background:rgba(11,47,45,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:80px;gap:1.5rem}
 .brand{display:flex;align-items:center;gap:.9rem;text-decoration:none;color:#fff}
-.brand svg{height:48px;width:auto;display:block}
+.brand svg{height:46px;width:auto}
 .brand .txt{display:flex;flex-direction:column;line-height:1}
-.brand .nome{font-weight:800;font-size:1.65rem;letter-spacing:.14em}
-.brand .sub{font-size:.8rem;color:var(--bege);margin-top:.35rem;letter-spacing:.04em}
+.brand .nome{font-weight:800;font-size:1.55rem;letter-spacing:.14em}
+.brand .sub{font-size:.76rem;color:var(--bege);margin-top:.35rem;letter-spacing:.04em}
 nav ul{display:flex;align-items:center;gap:2rem;list-style:none}
-nav a{text-decoration:none;font-weight:500;font-size:.98rem;color:#fff}
-nav a:not(.btn):hover{color:var(--bege)}
-nav .btn{min-height:44px;padding:.6rem 1.3rem;font-size:.95rem;color:var(--teal-esc)}
-.hero{position:relative;overflow:hidden;background:var(--teal);padding:clamp(3.5rem,8vw,6.5rem) 0 clamp(3.5rem,7vw,6rem)}
-.n-fundo{position:absolute;right:-2%;top:50%;height:130%;transform:translateY(-50%);opacity:.1;pointer-events:none}
-.hero .grid{position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.9fr);gap:clamp(2rem,5vw,5rem);align-items:end}
-.hero h1 span{display:block}
-.hero .lead{margin-top:1.8rem;font-size:1.2rem;color:var(--menta);max-width:52ch}
+nav a{text-decoration:none;font-weight:600;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.78);transition:color .2s}
+nav a:not(.btn):hover{color:var(--bege-claro)}
+nav .btn{min-height:44px;padding:.6rem 1.3rem;font-size:.9rem;letter-spacing:0;text-transform:none;color:var(--bege-claro);background:transparent;border-color:var(--bege);box-shadow:none}
+nav .btn:hover{background:var(--bege);color:var(--teal-fundo);transform:none}
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 520px at 8% 0%,rgba(178,158,132,.2),transparent 60%),radial-gradient(800px 600px at 100% 100%,rgba(23,90,87,.8),transparent 60%),var(--teal-fundo);padding:clamp(3rem,7vw,6rem) 0 clamp(4rem,8vw,7rem)}
+.n-fundo{position:absolute;left:38%;top:50%;height:120%;transform:translateY(-50%);opacity:.05;pointer-events:none}
+.hero .grid{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(2rem,5vw,5rem);align-items:center}
+.hero h1{margin-top:1.4rem}
+.hero .lead{margin-top:1.6rem;font-size:1.15rem;color:rgba(240,255,234,.82);max-width:48ch}
 .hero .acoes{margin-top:2.2rem;display:flex;flex-wrap:wrap;gap:.9rem}
-.indice{list-style:none;border-top:3px solid var(--bege)}
-.indice li{border-bottom:1px solid rgba(240,255,234,.22)}
-.indice a{display:flex;justify-content:space-between;gap:1rem;padding:.95rem .1rem;text-decoration:none;font-weight:600;color:#fff;transition:color .2s,padding .2s}
-.indice a:hover{color:var(--bege);padding-left:.6rem}
-.indice small{display:block;font-weight:400;font-size:.9rem;color:var(--menta);opacity:.8}
-.indice-titulo{font-weight:700;font-size:1.15rem;color:var(--bege);margin-bottom:.9rem}
+.foto-hero{position:relative}
+.foto-hero .moldura{border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 70px rgba(0,0,0,.35);aspect-ratio:1/1}
+.foto-hero img{width:100%;height:100%;object-fit:cover}
+.foto-hero .cartao{position:absolute;left:-2rem;bottom:2rem;width:min(300px,80%);padding:1.1rem 1.3rem;border-radius:16px;background:rgba(11,47,45,.82);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.16);color:#fff;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.cartao .topo-c{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--menta);opacity:.85}
+.cartao .ponto{width:9px;height:9px;border-radius:50%;background:#8ee6a3}
+.cartao strong{display:block;margin:.55rem 0 .7rem;font-size:1.15rem;line-height:1.3}
+.cartao .barra{height:6px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden}
+.cartao .barra i{display:block;height:100%;width:78%;border-radius:99px;background:linear-gradient(90deg,var(--bege-claro),var(--bege))}
 @media (prefers-reduced-motion:no-preference){
-.hero h1 span{opacity:0;transform:translateY(18px);animation:entra .8s cubic-bezier(.2,.7,.2,1) forwards}
-.hero h1 span:nth-child(2){animation-delay:.12s}
-.hero h1 span:nth-child(3){animation-delay:.24s}
+.hero .grid>div:first-child>*{opacity:0;transform:translateY(16px);animation:entra .8s cubic-bezier(.2,.7,.2,1) forwards}
+.hero .grid>div:first-child>*:nth-child(2){animation-delay:.1s}
+.hero .grid>div:first-child>*:nth-child(3){animation-delay:.2s}
+.hero .grid>div:first-child>*:nth-child(4){animation-delay:.3s}
 @keyframes entra{to{opacity:1;transform:none}}}
-section{padding:clamp(3.5rem,7vw,6rem) 0}
-.topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem 5rem;align-items:end;margin-bottom:clamp(2rem,4vw,3.5rem)}
-.topo p{color:var(--suave)}
+/* faixa de números */
+.faixa{background:var(--teal);color:#fff}
+.faixa .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.faixa .it{padding:2rem 1.5rem;border-left:1px solid rgba(255,255,255,.14)}
+.faixa .it:first-child{border-left:0;padding-left:0}
+.faixa b{display:block;font-size:1.5rem;font-weight:800;letter-spacing:-.01em;color:var(--bege-claro)}
+.faixa span{font-size:.92rem;color:rgba(240,255,234,.8)}
+/* seções */
+section{padding:clamp(4rem,8vw,7rem) 0}
+.cab{max-width:46rem;margin:0 auto clamp(2.5rem,5vw,4rem);text-align:center}
+.cab p{margin:1.1rem auto 0;color:var(--suave)}
 .solucoes{background:var(--menta)}
-.lista{display:grid;grid-template-columns:1fr 1fr;column-gap:5rem}
-.item{padding:2rem 0 2.2rem;border-top:1px solid var(--linha)}
-.item h3{margin-bottom:.7rem}
-.traco{display:block;width:44px;height:4px;background:var(--bege);margin-bottom:1.1rem}
-.boardroom{background:var(--teal-esc);color:var(--menta)}
-.boardroom h2{color:#fff}
-.boardroom .dupla{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,5rem);align-items:center}
-.boardroom p{margin-top:1.4rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{position:relative;background:#fff;border:1px solid var(--linha);border-radius:18px;padding:2rem 1.8rem 1.8rem;display:flex;flex-direction:column;gap:.8rem;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(23,90,87,.12);border-color:var(--bege)}
+.card::before{content:"";display:block;width:46px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--bege-claro),var(--bege));margin-bottom:.6rem}
+.card p{color:var(--suave);font-size:1rem}
+.card a{margin-top:auto;padding-top:.6rem;font-weight:700;font-size:.95rem;color:var(--teal);text-decoration:none}
+.card a::after{content:" \203A";transition:margin .2s}
+.card a:hover::after{margin-left:.3rem}
+.card.larga{grid-column:1/-1;flex-direction:row;align-items:center;gap:2rem;background:var(--teal);border-color:var(--teal)}
+.card.larga::before{display:none}
+.card.larga h3{color:#fff;min-width:14rem}
+.card.larga p{color:rgba(240,255,234,.85)}
+.card.larga a{color:var(--bege-claro);margin:0;padding:0;white-space:nowrap}
+/* boardroom */
+.boardroom{background:var(--teal-fundo);color:rgba(240,255,234,.85)}
+.boardroom .dupla{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(2rem,6vw,5.5rem);align-items:center}
+.boardroom .foto{border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.12);aspect-ratio:4/5;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.boardroom .foto img{width:100%;height:100%;object-fit:cover}
+.boardroom h2{color:#fff;margin-top:1.2rem}
+.boardroom p{margin-top:1.3rem}
+.inclui{list-style:none;margin-top:1.8rem;display:grid;gap:.9rem}
+.inclui li{position:relative;padding:1rem 1.2rem 1rem 3.2rem;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);color:#fff}
+.inclui li::before{content:"";position:absolute;left:1.2rem;top:1.15rem;width:.95rem;height:.5rem;border-left:3px solid var(--bege);border-bottom:3px solid var(--bege);transform:rotate(-45deg)}
 .boardroom .btn{margin-top:2rem}
-.inclui{list-style:none;background:var(--menta);color:var(--texto);border-radius:6px;padding:.5rem 2rem}
-.inclui li{padding:1.15rem 0 1.15rem 2rem;position:relative;border-bottom:1px solid var(--linha)}
-.inclui li:last-child{border-bottom:0}
-.inclui li::before{content:"";position:absolute;left:0;top:1.55rem;width:.9rem;height:.5rem;border-left:3px solid var(--teal);border-bottom:3px solid var(--teal);transform:rotate(-45deg) translateY(-3px)}
-.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;counter-reset:p}
-.passo{border-top:3px solid var(--teal);padding-top:1.4rem}
-.passo::before{counter-increment:p;content:counter(p);font-weight:800;font-size:3rem;line-height:1;color:var(--bege);display:block;margin-bottom:.8rem}
+/* processo */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;counter-reset:p}
+.passo{position:relative;padding:2.2rem 1.8rem;border-radius:18px;background:var(--menta);border:1px solid var(--linha)}
+.passo::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:var(--teal);color:var(--bege-claro);font-weight:800;font-size:1.3rem;margin-bottom:1.3rem}
 .passo h3{margin-bottom:.6rem}
-.base{background:var(--menta);padding:clamp(2.5rem,5vw,4rem) 0}
-.base .linha{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:2rem 5rem;align-items:center}
-.base h2{font-size:clamp(1.7rem,3vw,2.4rem)}
-.contato{background:var(--teal);color:#fff}
+.passo p{color:var(--suave)}
+/* sobre */
+.sobre{background:var(--menta)}
+.sobre .dupla{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(2rem,6vw,5.5rem);align-items:center}
+.sobre h2{margin:1.1rem 0 1.4rem}
+.sobre p+p{margin-top:1rem}
+.sobre .foto{border-radius:22px;overflow:hidden;aspect-ratio:5/4;box-shadow:0 26px 56px rgba(23,90,87,.18)}
+.sobre .foto img{width:100%;height:100%;object-fit:cover}
+.lema{margin-top:1.8rem;padding-left:1.2rem;border-left:4px solid var(--bege);font-weight:700;font-size:1.25rem;color:var(--teal)}
+.pill-claro{border-color:var(--bege);background:rgba(178,158,132,.14);color:var(--teal)}
+/* contato */
+.contato{background:radial-gradient(800px 500px at 0% 0%,rgba(178,158,132,.18),transparent 60%),var(--teal-fundo);color:#fff}
 .contato h2{color:#fff}
-.contato .dupla{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:2.5rem 5rem;align-items:center}
-.contato p{margin-top:1.2rem;color:var(--menta)}
-.contato .links{display:flex;flex-direction:column;gap:.9rem;align-items:flex-start}
-.contato .end{margin-top:.6rem;font-size:.95rem;color:var(--bege)}
-footer{background:var(--teal-esc);padding:1.6rem 0 2rem;font-size:.92rem;color:var(--menta)}
-footer .linha{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem 3rem}
-footer strong{color:var(--bege);font-weight:700}
-.oculto{display:none !important}
-@media (max-width:900px){
-.hero .grid,.topo,.lista,.boardroom .dupla,.passos,.base .linha,.contato .dupla{grid-template-columns:1fr}
-.lista{column-gap:0}.passos{gap:2.2rem}
-nav li:not(:last-child){display:none}
-.n-fundo{height:90%;right:-25%}
-.brand .sub{font-size:.7rem}}
-@media (max-width:520px){.btn{width:100%}.contato .links{align-items:stretch}.brand .nome{font-size:1.35rem}}
-.contato .dupla{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start}
-.form{background:var(--menta);color:var(--texto);border-radius:8px;padding:clamp(1.5rem,3vw,2.5rem);display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.contato .dupla{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:2.5rem 5rem;align-items:start}
+.contato .esq p{margin-top:1.2rem;color:rgba(240,255,234,.85)}
+.contato .dados{margin-top:2rem;display:grid;gap:.5rem;font-size:.98rem;color:rgba(240,255,234,.85)}
+.contato .dados a{color:var(--bege-claro)}
+.form{background:var(--menta);color:var(--texto);border-radius:20px;padding:clamp(1.5rem,3vw,2.5rem);display:grid;grid-template-columns:1fr 1fr;gap:1rem;box-shadow:0 30px 70px rgba(0,0,0,.3)}
 .form .topo-form{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.4rem 1rem}
-.form h3{font-size:1.6rem;color:var(--teal)}
+.form h3{font-size:1.6rem}
 .form .nota{font-size:.9rem;color:var(--suave)}
 .form .campo{display:flex;flex-direction:column;gap:.35rem}
 .form .campo.cheio,.form .aceite,.form .btn{grid-column:1/-1}
 .form label{font-size:.9rem;font-weight:600;color:var(--teal)}
-.form input,.form select,.form textarea{width:100%;font:400 1rem/1.4 var(--sans);color:var(--texto);background:#fff;border:1.5px solid var(--linha);border-radius:6px;padding:.85rem 1rem;min-height:50px}
+.form input,.form select,.form textarea{width:100%;font:400 1rem/1.4 var(--sans);color:var(--texto);background:#fff;border:1.5px solid var(--linha);border-radius:10px;padding:.85rem 1rem;min-height:50px}
 .form textarea{min-height:130px;resize:vertical}
 .form input:focus,.form select:focus,.form textarea:focus{outline:3px solid var(--bege);outline-offset:1px;border-color:var(--teal)}
 .form .aceite{display:flex;gap:.7rem;align-items:flex-start;font-size:.9rem;color:var(--suave)}
 .form .aceite input{width:20px;min-height:20px;margin-top:.2rem;accent-color:var(--teal)}
 .form .btn{width:100%;font-size:1.05rem}
-.contato .alt{margin-top:1.4rem;font-size:.95rem;color:var(--menta)}
-.contato .alt a{color:#fff}
-@media (max-width:900px){.contato .dupla{grid-template-columns:1fr}.form{grid-template-columns:1fr}}
+/* rodapé */
+footer{background:#07201f;color:rgba(240,255,234,.75);padding:clamp(3rem,6vw,4.5rem) 0 1.6rem;font-size:.95rem}
+footer .cols{display:grid;grid-template-columns:1.3fr .7fr 1fr;gap:2.5rem}
+footer h4{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--bege);margin-bottom:1rem;font-weight:700}
+footer ul{list-style:none;display:grid;gap:.55rem}
+footer a{text-decoration:none}
+footer a:hover{color:var(--bege-claro)}
+footer .marca{display:flex;align-items:center;gap:.8rem;color:#fff;margin-bottom:1rem}
+footer .marca svg{height:40px;width:auto}
+footer .marca b{font-size:1.3rem;letter-spacing:.14em}
+footer .fim{margin-top:2.5rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 2rem;font-size:.88rem}
+.oculto{display:none !important}
+@media (max-width:980px){
+.hero .grid,.boardroom .dupla,.sobre .dupla,.contato .dupla{grid-template-columns:1fr}
+.foto-hero .cartao{left:1rem}
+.cards{grid-template-columns:1fr 1fr}
+.passos{grid-template-columns:1fr}
+.faixa .wrap{grid-template-columns:1fr 1fr}
+.faixa .it:nth-child(3){border-left:0;padding-left:0}
+nav li:not(:last-child){display:none}
+.boardroom .foto{aspect-ratio:16/10}
+footer .cols{grid-template-columns:1fr 1fr}
+.card.larga{flex-direction:column;align-items:flex-start;gap:.8rem}
+.n-fundo{display:none}}
+@media (max-width:620px){
+.cards,.form{grid-template-columns:1fr}
+.btn{width:100%}
+footer .cols{grid-template-columns:1fr}
+.brand .nome{font-size:1.3rem}.brand .sub{font-size:.68rem}}
 </style>
 </head>
 <body>
@@ -135,96 +183,108 @@ nav li:not(:last-child){display:none}
 <li><a href="#solucoes">Soluções</a></li>
 <li><a href="#boardroom">Boardroom</a></li>
 <li><a href="#metodo">Como trabalhamos</a></li>
-<li><a href="#contato" class="btn btn-bege">Fale conosco</a></li>
+<li><a href="#sobre">Sobre nós</a></li>
+<li><a href="#contato" class="btn">Fale conosco</a></li>
 </ul>
 </nav>
 </div>
 </header>
 <main id="inicio">
-<div class="hero"><svg class="n-fundo" viewBox="836 132 468 560" aria-hidden="true"><use href="#n-marca"/></svg>
+<div class="hero">
+<svg class="n-fundo" viewBox="836 132 468 560" aria-hidden="true"><use href="#n-marca"/></svg>
 <div class="wrap grid">
 <div>
-<h1><span>Decidir melhor,</span><span>pagar o tributo justo,</span><span>crescer com segurança.</span></h1>
+<span class="pill">Consultoria e assessoria empresarial</span>
+<h1>Decidir melhor, pagar o <span class="grad">tributo justo</span>, crescer com segurança.</h1>
 <p class="lead">A NEXUS atua ao lado do dono da empresa em planejamento tributário, recuperação tributária, controladoria e gestão financeira, transformando informação em decisão.</p>
 <div class="acoes">
 <a href="#contato" class="btn btn-bege">Agendar uma conversa</a>
-<a href="#solucoes" class="btn btn-linha">Conhecer as soluções</a>
+<a href="#solucoes" class="btn btn-escuro">Conhecer as soluções</a>
 </div>
 </div>
-<aside aria-label="Atalhos para as soluções">
-<p class="indice-titulo">Como podemos ajudar</p>
-<ul class="indice">
-<li><a href="#solucoes"><span>Planejamento tributário<small>Pagar apenas o que a lei exige</small></span></a></li>
-<li><a href="#solucoes"><span>Recuperação tributária<small>Tributos pagos a maior</small></span></a></li>
-<li><a href="#solucoes"><span>Controladoria e gestão financeira<small>Caixa, resultado e indicadores</small></span></a></li>
-<li><a href="#solucoes"><span>Estratégia e governança<small>Metas, rotinas de decisão e conselho</small></span></a></li>
-</ul>
-</aside>
+<div class="foto-hero">
+<div class="moldura"><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80" alt="Sala de reunião moderna com mesa e paredes de vidro"></div>
+<div class="cartao">
+<div class="topo-c"><span class="ponto"></span>Boardroom</div>
+<strong>Reunião mensal de resultados com os sócios</strong>
+<div class="barra"><i></i></div>
+</div>
+</div>
+</div>
+</div>
+<div class="faixa">
+<div class="wrap">
+<div class="it"><b>Micro a grande porte</b><span>Empresas de todos os tamanhos</span></div>
+<div class="it"><b>Tributário</b><span>Planejamento e recuperação</span></div>
+<div class="it"><b>Financeiro</b><span>Controladoria e gestão</span></div>
+<div class="it"><b>Pinhais, PR</b><span>Sede da NEXUS</span></div>
 </div>
 </div>
 <section id="solucoes" class="solucoes">
 <div class="wrap">
-<div class="topo">
+<div class="cab">
 <h2>Soluções para quem dirige a empresa</h2>
-<p>Atendemos empresas de micro a grande porte. O foco é apoiar as decisões que mudam o resultado do negócio, não apenas cumprir obrigações.</p>
+<p>O foco é apoiar as decisões que mudam o resultado do negócio, não apenas cumprir obrigações.</p>
 </div>
-<div class="lista">
-<article class="item">
-<span class="traco" aria-hidden="true"></span>
+<div class="cards">
+<article class="card">
 <h3>Estratégia empresarial</h3>
 <p>Diagnóstico do negócio, definição de metas, indicadores e plano de ação para crescer com margem e previsibilidade.</p>
+<a href="#contato">Saber mais</a>
 </article>
-<article class="item">
-<span class="traco" aria-hidden="true"></span>
+<article class="card">
 <h3>Governança e conselho administrativo</h3>
 <p>Estruturação de rotinas de decisão, definição de papéis entre sócios e gestores, apoio à formação do conselho.</p>
+<a href="#contato">Saber mais</a>
 </article>
-<article class="item">
-<span class="traco" aria-hidden="true"></span>
+<article class="card">
 <h3>Planejamento tributário</h3>
 <p>Escolha do regime mais vantajoso, estrutura societária adequada, projeção de resultado e preparação da empresa para a Reforma Tributária.</p>
+<a href="#contato">Saber mais</a>
 </article>
-<article class="item">
-<span class="traco" aria-hidden="true"></span>
+<article class="card">
 <h3>Recuperação tributária</h3>
 <p>Levantamento de tributos pagos a maior nos últimos anos, com condução dos pedidos de restituição ou compensação cabíveis.</p>
+<a href="#contato">Saber mais</a>
 </article>
-<article class="item">
-<span class="traco" aria-hidden="true"></span>
+<article class="card">
 <h3>Controladoria e gestão financeira</h3>
 <p>Fluxo de caixa, DRE gerencial, indicadores, controle de contas a pagar e a receber, com a rotina financeira executada por nossa equipe quando você preferir terceirizar.</p>
+<a href="#contato">Saber mais</a>
 </article>
-<article class="item">
-<span class="traco" aria-hidden="true"></span>
+<article class="card">
 <h3>Estrutura societária e holdings</h3>
 <p>Reorganizações, entrada ou saída de sócios, holdings patrimoniais ou familiares, pensando em proteção e sucessão.</p>
+<a href="#contato">Saber mais</a>
 </article>
-<article class="item">
-<span class="traco" aria-hidden="true"></span>
+<article class="card larga">
 <h3>Contabilidade</h3>
 <p>Escrituração, apuração de impostos, obrigações acessórias, folha e fechamentos mensais, executados com conferência para evitar divergências antes que virem problema.</p>
+<a href="#contato">Saber mais</a>
 </article>
 </div>
 </div>
 </section>
 <section id="boardroom" class="boardroom">
 <div class="wrap dupla">
+<div class="foto"><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1000&q=80" alt="Reunião de trabalho ao redor de uma mesa" loading="lazy"></div>
 <div>
+<span class="pill">Diretoria compartilhada</span>
 <h2>Boardroom, uma mesa de decisão estratégica a serviço da sua empresa.</h2>
 <p>Em vez de contratar um projeto pontual, você conta com uma equipe operando a rotina nos bastidores. Um responsável acompanha estratégia, finanças e tributos todo mês, apresenta os resultados aos sócios e define com vocês os próximos passos.</p>
-<a href="#contato" class="btn btn-bege">Quero conhecer o Boardroom</a>
-</div>
 <ul class="inclui" aria-label="O que o Boardroom inclui">
 <li>Reunião periódica de resultados com sócios e diretoria</li>
 <li>Metas e indicadores definidos sob medida para o seu negócio</li>
 <li>Governança: pautas, rituais e acompanhamento das decisões</li>
 <li>Visão tributária e financeira contínua, não apenas na hora do imposto</li>
 </ul>
+<a href="#contato" class="btn btn-bege">Quero conhecer o Boardroom</a>
+</div>
 </div>
 </section>
 <section id="metodo">
 <div class="wrap">
-<div class="topo">
+<div class="cab">
 <h2>Como trabalhamos</h2>
 <p>Um caminho simples, que começa entendendo a empresa antes de propor qualquer coisa.</p>
 </div>
@@ -244,14 +304,29 @@ nav li:not(:last-child){display:none}
 </div>
 </div>
 </section>
-<section id="contato" class="contato">
-<div class="wrap">
-<div class="dupla">
+<section id="sobre" class="sobre">
+<div class="wrap dupla">
 <div>
+<span class="pill pill-claro">Sobre nós</span>
+<h2>Estratégia, tributos e finanças na mesma mesa.</h2>
+<p>A NEXUS Inteligência de Negócios é uma consultoria e assessoria empresarial com sede em Pinhais, no Paraná. Trabalhamos com donos e sócios de empresas de micro a grande porte que querem decidir com números, pagar o tributo correto e ter uma rotina financeira organizada.</p>
+<p>Nossa equipe reúne experiência em contabilidade, tributos e gestão, e acompanha cada cliente de perto, do diagnóstico à rotina mensal.</p>
+<div class="lema">Diagnosticar, decidir, acompanhar.</div>
+</div>
+<div class="foto"><img src="https://images.unsplash.com/photo-1573164574511-73c773193279?auto=format&fit=crop&w=1100&q=80" alt="Equipe reunida em sala de trabalho" loading="lazy"></div>
+</div>
+</section>
+<section id="contato" class="contato">
+<div class="wrap dupla">
+<div class="esq">
 <h2>Vamos conversar sobre a sua empresa?</h2>
 <p>Conte rapidamente o que você faz e o que precisa resolver. Respondemos para combinar uma conversa sem compromisso.</p>
+<div class="dados">
+<span>Rua 24 de Maio, 275, Centro, Pinhais, PR</span>
+<span><a href="mailto:roger@nexusin.com.br">roger@nexusin.com.br</a></span>
+<span><a href="https://wa.me/5541998952053" target="_blank" rel="noopener">WhatsApp (41) 99895-2053</a></span>
 </div>
-<div>
+</div>
 <form class="form" id="form-contato" novalidate>
 <div class="topo-form"><h3>Envie sua mensagem</h3><span class="nota">resposta pelo WhatsApp</span></div>
 <div class="campo"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
@@ -260,34 +335,57 @@ nav li:not(:last-child){display:none}
 <div class="campo"><label for="f-serv">Qual serviço você procura?</label><select id="f-serv" name="serv" required><option value="">Selecione</option><option>Estratégia empresarial</option><option>Governança e conselho administrativo</option><option>Planejamento tributário</option><option>Recuperação tributária</option><option>Controladoria e gestão financeira</option><option>Estrutura societária e holdings</option><option>Contabilidade</option><option>Boardroom</option><option>Outro assunto</option></select></div>
 <div class="campo cheio"><label for="f-msg">Conte um pouco sobre sua empresa</label><textarea id="f-msg" name="msg"></textarea></div>
 <label class="aceite"><input type="checkbox" id="f-ok" required><span>Concordo em enviar estes dados à NEXUS para retorno do contato.</span></label>
-<button type="submit" class="btn btn-bege">Enviar mensagem</button>
+<button type="submit" class="btn btn-teal">Enviar mensagem</button>
 </form>
-<p class="alt">Prefere e-mail? Escreva para <a href="mailto:roger@nexusin.com.br">roger@nexusin.com.br</a>. Estamos na Rua 24 de Maio, 275, Centro, Pinhais, PR.</p>
-</div>
-</div>
 </div>
 </section>
 </main>
 <footer>
-<div class="wrap linha">
-<div><strong>NEXUS</strong> Inteligência de Negócios Ltda<br>CNPJ 62.454.677/0001-57</div>
-<div>Rua 24 de Maio, 275, Centro, Pinhais, PR<br><span id="ano"></span> NEXUS. Todos os direitos reservados.</div>
+<div class="wrap">
+<div class="cols">
+<div>
+<div class="marca"><svg viewBox="836 132 468 560" aria-hidden="true"><use href="#n-marca"/></svg><b>NEXUS</b></div>
+<p>Consultoria e assessoria empresarial: estratégia, tributos e finanças para quem dirige a empresa.</p>
+</div>
+<div>
+<h4>Links rápidos</h4>
+<ul>
+<li><a href="#solucoes">Soluções</a></li>
+<li><a href="#boardroom">Boardroom</a></li>
+<li><a href="#metodo">Como trabalhamos</a></li>
+<li><a href="#sobre">Sobre nós</a></li>
+<li><a href="#contato">Contato</a></li>
+</ul>
+</div>
+<div>
+<h4>Contato</h4>
+<ul>
+<li>Rua 24 de Maio, 275, Centro, Pinhais, PR</li>
+<li><a href="mailto:roger@nexusin.com.br">roger@nexusin.com.br</a></li>
+<li><a href="https://wa.me/5541998952053" target="_blank" rel="noopener">(41) 99895-2053</a></li>
+</ul>
+</div>
+</div>
+<div class="fim">
+<span>NEXUS Inteligência de Negócios Ltda, CNPJ 62.454.677/0001-57</span>
+<span id="ano"></span>
+</div>
 </div>
 </footer>
 <script>
 var NEXUS = { whatsapp: "5541998952053" };
-document.getElementById("ano").textContent = "© " + new Date().getFullYear();
+document.getElementById("ano").textContent = "© " + new Date().getFullYear() + " NEXUS. Todos os direitos reservados.";
 document.getElementById("form-contato").addEventListener("submit", function (ev) {
-  ev.preventDefault();
-  var f = ev.target;
-  if (!f.reportValidity()) return;
-  var t = "Olá, vim pelo site da NEXUS.\n" +
-    "Nome: " + f.nome.value + "\n" +
-    "Telefone: " + f.tel.value + "\n" +
-    (f.mail.value ? "E-mail: " + f.mail.value + "\n" : "") +
-    "Serviço: " + f.serv.value + "\n" +
-    (f.msg.value ? "Sobre a empresa: " + f.msg.value : "");
-  window.open("https://wa.me/" + NEXUS.whatsapp + "?text=" + encodeURIComponent(t), "_blank", "noopener");
+ev.preventDefault();
+var f = ev.target;
+if (!f.reportValidity()) return;
+var t = "Olá, vim pelo site da NEXUS.\n" +
+"Nome: " + f.nome.value + "\n" +
+"Telefone: " + f.tel.value + "\n" +
+(f.mail.value ? "E-mail: " + f.mail.value + "\n" : "") +
+"Serviço: " + f.serv.value + "\n" +
+(f.msg.value ? "Sobre a empresa: " + f.msg.value : "");
+window.open("https://wa.me/" + NEXUS.whatsapp + "?text=" + encodeURIComponent(t), "_blank", "noopener");
 });
 </script>
 </body>
