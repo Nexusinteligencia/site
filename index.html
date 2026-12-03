@@ -5,325 +5,269 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NEXUS Inteligência de Negócios | Consultoria e assessoria empresarial em Pinhais, PR</title>
 <meta name="description" content="Consultoria e assessoria empresarial: planejamento tributário, recuperação tributária, controladoria, gestão financeira, estratégia e governança. Atendemos empresas de micro a grande porte.">
-<meta name="theme-color" content="#B00000">
+<meta name="theme-color" content="#175a57">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --branco:#FFFFFF;
-  --nevoa:#F6F5F7;
-  --rubi:#B00000;
-  --rubi-claro:#FBEDED;
-  --grafite:#37373D;
-  --suave:#6B6B73;
-  --linha:#E6E3E8;
-  --serif:"Instrument Serif","Times New Roman",serif;
-  --sans:"Albert Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-}
+:root{--teal:#175a57;--teal-esc:#10413f;--menta:#f0ffea;--bege:#b29e84;--branco:#fff;--texto:#1d3b39;--suave:#52716e;--linha:#d5e6d6;
+--sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{font-family:var(--sans);font-size:1.0625rem;line-height:1.65;color:var(--grafite);background:var(--branco);-webkit-font-smoothing:antialiased}
+body{font-family:var(--sans);font-size:1.0625rem;line-height:1.65;color:var(--texto);background:var(--branco);-webkit-font-smoothing:antialiased}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--rubi);outline-offset:3px;border-radius:2px}
+:focus-visible{outline:3px solid var(--bege);outline-offset:3px;border-radius:2px}
 .wrap{width:min(1180px,100% - 3rem);margin-inline:auto}
-
-/* tipografia */
-h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--rubi);line-height:1.02;letter-spacing:-.01em}
-h1{font-size:clamp(2.8rem,7vw,6.2rem)}
-h2{font-size:clamp(2.25rem,4.6vw,3.75rem)}
-h3{font-size:1.75rem;line-height:1.1}
+h1,h2,h3{font-weight:700;color:var(--teal);line-height:1.08;letter-spacing:-.02em}
+h1{font-size:clamp(2.5rem,6vw,5rem);color:#fff}
+h2{font-size:clamp(2rem,4vw,3.25rem)}
+h3{font-size:1.35rem;line-height:1.2;letter-spacing:-.01em}
 p{max-width:62ch}
-
-/* botões */
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.8rem 1.6rem;font:600 1rem/1 var(--sans);text-decoration:none;border:2px solid var(--rubi);border-radius:999px;transition:background .2s,color .2s,border-color .2s}
-.btn-solid{background:var(--rubi);color:#fff}
-.btn-solid:hover{background:#8F0000;border-color:#8F0000}
-.btn-line{background:transparent;color:var(--rubi)}
-.btn-line:hover{background:var(--rubi);color:#fff}
-.btn-white{background:#fff;color:var(--rubi);border-color:#fff}
-.btn-white:hover{background:var(--rubi-claro);border-color:var(--rubi-claro)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.8rem 1.7rem;font:600 1rem/1 var(--sans);text-decoration:none;border:2px solid var(--bege);border-radius:4px;transition:background .2s,color .2s,border-color .2s}
+.btn-bege{background:var(--bege);color:var(--teal-esc)}
+.btn-bege:hover{background:#c4b399;border-color:#c4b399}
+.btn-linha{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.btn-linha:hover{background:#fff;color:var(--teal)}
+.btn-teal{background:var(--teal);color:#fff;border-color:var(--teal)}
+.btn-teal:hover{background:var(--teal-esc);border-color:var(--teal-esc)}
+.btn-white{background:#fff;color:var(--teal);border-color:#fff}
+.btn-white:hover{background:var(--menta);border-color:var(--menta)}
 .btn-white-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
-.btn-white-line:hover{background:#fff;color:var(--rubi)}
-
-/* cabeçalho */
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
-.bar{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:1.5rem}
-.brand{display:flex;align-items:baseline;gap:.7rem;text-decoration:none}
-.brand img{height:34px;width:auto;display:block}
-.brand .nome{font-family:var(--serif);font-size:2rem;line-height:1;color:var(--rubi);letter-spacing:.01em}
-.brand .sub{font-size:.9rem;color:var(--suave)}
+.btn-white-line:hover{background:#fff;color:var(--teal)}
+header{position:sticky;top:0;z-index:20;background:var(--teal);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:84px;gap:1.5rem}
+.brand{display:flex;align-items:center;gap:.9rem;text-decoration:none;color:#fff}
+.brand svg{height:48px;width:auto;display:block}
+.brand .txt{display:flex;flex-direction:column;line-height:1}
+.brand .nome{font-weight:800;font-size:1.65rem;letter-spacing:.14em}
+.brand .sub{font-size:.8rem;color:var(--bege);margin-top:.35rem;letter-spacing:.04em}
 nav ul{display:flex;align-items:center;gap:2rem;list-style:none}
-nav a{text-decoration:none;font-weight:500;font-size:.98rem}
-nav a:not(.btn):hover{color:var(--rubi)}
-nav .btn{min-height:44px;padding:.6rem 1.3rem;font-size:.95rem;color:#fff}
-
-/* hero */
-.hero{padding:clamp(3.5rem,8vw,6.5rem) 0 clamp(3rem,6vw,5rem)}
-.hero .grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,.9fr);gap:clamp(2rem,5vw,5rem);align-items:end}
+nav a{text-decoration:none;font-weight:500;font-size:.98rem;color:#fff}
+nav a:not(.btn):hover{color:var(--bege)}
+nav .btn{min-height:44px;padding:.6rem 1.3rem;font-size:.95rem;color:var(--teal-esc)}
+.hero{position:relative;overflow:hidden;background:var(--teal);padding:clamp(3.5rem,8vw,6.5rem) 0 clamp(3.5rem,7vw,6rem)}
+.n-fundo{position:absolute;right:-2%;top:50%;height:130%;transform:translateY(-50%);opacity:.1;pointer-events:none}
+.hero .grid{position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.9fr);gap:clamp(2rem,5vw,5rem);align-items:end}
 .hero h1 span{display:block}
-.hero .lead{margin-top:2rem;font-size:1.2rem;color:var(--grafite);max-width:52ch}
-.hero .acoes{margin-top:2.25rem;display:flex;flex-wrap:wrap;gap:.9rem}
-.indice{list-style:none;border-top:2px solid var(--rubi)}
-.indice li{border-bottom:1px solid var(--linha)}
-.indice a{display:flex;justify-content:space-between;gap:1rem;padding:.95rem .1rem;text-decoration:none;font-weight:500;transition:color .2s,padding .2s}
-.indice a:hover{color:var(--rubi);padding-left:.6rem}
-.indice small{display:block;font-weight:400;font-size:.9rem;color:var(--suave)}
-.indice-titulo{font-family:var(--serif);font-size:1.5rem;color:var(--rubi);margin-bottom:.9rem}
-
-/* animação única de entrada do hero */
+.hero .lead{margin-top:1.8rem;font-size:1.2rem;color:var(--menta);max-width:52ch}
+.hero .acoes{margin-top:2.2rem;display:flex;flex-wrap:wrap;gap:.9rem}
+.indice{list-style:none;border-top:3px solid var(--bege)}
+.indice li{border-bottom:1px solid rgba(240,255,234,.22)}
+.indice a{display:flex;justify-content:space-between;gap:1rem;padding:.95rem .1rem;text-decoration:none;font-weight:600;color:#fff;transition:color .2s,padding .2s}
+.indice a:hover{color:var(--bege);padding-left:.6rem}
+.indice small{display:block;font-weight:400;font-size:.9rem;color:var(--menta);opacity:.8}
+.indice-titulo{font-weight:700;font-size:1.15rem;color:var(--bege);margin-bottom:.9rem}
 @media (prefers-reduced-motion:no-preference){
-  .hero h1 span{opacity:0;transform:translateY(18px);animation:entra .8s cubic-bezier(.2,.7,.2,1) forwards}
-  .hero h1 span:nth-child(2){animation-delay:.12s}
-  .hero h1 span:nth-child(3){animation-delay:.24s}
-  @keyframes entra{to{opacity:1;transform:none}}
-}
-
-/* seções */
+.hero h1 span{opacity:0;transform:translateY(18px);animation:entra .8s cubic-bezier(.2,.7,.2,1) forwards}
+.hero h1 span:nth-child(2){animation-delay:.12s}
+.hero h1 span:nth-child(3){animation-delay:.24s}
+@keyframes entra{to{opacity:1;transform:none}}}
 section{padding:clamp(3.5rem,7vw,6rem) 0}
 .topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem 5rem;align-items:end;margin-bottom:clamp(2rem,4vw,3.5rem)}
 .topo p{color:var(--suave)}
-
-/* soluções */
-.solucoes{background:var(--nevoa)}
+.solucoes{background:var(--menta)}
 .lista{display:grid;grid-template-columns:1fr 1fr;column-gap:5rem}
-.item{padding:2rem 0 2.2rem;border-top:1px solid #D9D4DB}
+.item{padding:2rem 0 2.2rem;border-top:1px solid var(--linha)}
 .item h3{margin-bottom:.7rem}
-.item p{color:var(--grafite)}
-.item .linha-rubi{display:block;width:44px;height:3px;background:var(--rubi);margin-bottom:1.1rem}
-
-/* boardroom */
-.boardroom{background:var(--rubi-claro)}
+.traco{display:block;width:44px;height:4px;background:var(--bege);margin-bottom:1.1rem}
+.boardroom{background:var(--teal-esc);color:var(--menta)}
+.boardroom h2{color:#fff}
 .boardroom .dupla{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,5rem);align-items:center}
 .boardroom p{margin-top:1.4rem}
 .boardroom .btn{margin-top:2rem}
-.inclui{list-style:none;background:#fff;border-radius:6px;padding:.5rem 2rem;box-shadow:0 1px 0 var(--linha)}
+.inclui{list-style:none;background:var(--menta);color:var(--texto);border-radius:6px;padding:.5rem 2rem}
 .inclui li{padding:1.15rem 0 1.15rem 2rem;position:relative;border-bottom:1px solid var(--linha)}
 .inclui li:last-child{border-bottom:0}
-.inclui li::before{content:"";position:absolute;left:0;top:1.55rem;width:.9rem;height:.5rem;border-left:3px solid var(--rubi);border-bottom:3px solid var(--rubi);transform:rotate(-45deg) translateY(-3px)}
-
-/* método */
+.inclui li::before{content:"";position:absolute;left:0;top:1.55rem;width:.9rem;height:.5rem;border-left:3px solid var(--teal);border-bottom:3px solid var(--teal);transform:rotate(-45deg) translateY(-3px)}
 .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;counter-reset:p}
-.passo{border-top:2px solid var(--rubi);padding-top:1.4rem}
-.passo::before{counter-increment:p;content:counter(p);font-family:var(--serif);font-size:3.5rem;line-height:1;color:var(--rubi);display:block;margin-bottom:.8rem}
-.passo h3{margin-bottom:.6rem;font-size:1.9rem}
-
-/* contabilidade */
-.base{padding:clamp(2.5rem,5vw,4rem) 0;border-block:1px solid var(--linha)}
+.passo{border-top:3px solid var(--teal);padding-top:1.4rem}
+.passo::before{counter-increment:p;content:counter(p);font-weight:800;font-size:3rem;line-height:1;color:var(--bege);display:block;margin-bottom:.8rem}
+.passo h3{margin-bottom:.6rem}
+.base{background:var(--menta);padding:clamp(2.5rem,5vw,4rem) 0}
 .base .linha{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:2rem 5rem;align-items:center}
-.base h2{font-size:clamp(1.9rem,3.4vw,2.7rem)}
-
-/* contato */
-.contato{background:var(--rubi);color:#fff;padding-bottom:0;overflow:hidden}
+.base h2{font-size:clamp(1.7rem,3vw,2.4rem)}
+.contato{background:var(--teal);color:#fff}
 .contato h2{color:#fff}
 .contato .dupla{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:2.5rem 5rem;align-items:center}
-.contato p{margin-top:1.2rem;color:rgba(255,255,255,.92)}
+.contato p{margin-top:1.2rem;color:var(--menta)}
 .contato .links{display:flex;flex-direction:column;gap:.9rem;align-items:flex-start}
-.contato .end{margin-top:.6rem;font-size:.95rem;color:rgba(255,255,255,.85)}
-.marca-grande{font-family:var(--serif);color:rgba(255,255,255,.14);font-size:clamp(5rem,24vw,22rem);line-height:.78;letter-spacing:-.02em;margin-top:clamp(2rem,5vw,4rem);white-space:nowrap;user-select:none;transform:translateY(.12em)}
-
-/* rodapé */
-footer{padding:1.6rem 0 2rem;font-size:.92rem;color:var(--suave)}
+.contato .end{margin-top:.6rem;font-size:.95rem;color:var(--bege)}
+footer{background:var(--teal-esc);padding:1.6rem 0 2rem;font-size:.92rem;color:var(--menta)}
 footer .linha{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem 3rem}
-footer strong{color:var(--rubi);font-weight:600}
+footer strong{color:var(--bege);font-weight:700}
 .oculto{display:none !important}
-
 @media (max-width:900px){
-  .hero .grid,.topo,.lista,.boardroom .dupla,.passos,.base .linha,.contato .dupla{grid-template-columns:1fr}
-  .lista{column-gap:0}
-  .passos{gap:2.2rem}
-  nav li:not(:last-child){display:none}
-  .brand .sub{display:none}
-}
-@media (max-width:520px){
-  .btn{width:100%}
-  .contato .links{align-items:stretch}
-}
+.hero .grid,.topo,.lista,.boardroom .dupla,.passos,.base .linha,.contato .dupla{grid-template-columns:1fr}
+.lista{column-gap:0}.passos{gap:2.2rem}
+nav li:not(:last-child){display:none}
+.n-fundo{height:90%;right:-25%}
+.brand .sub{font-size:.7rem}}
+@media (max-width:520px){.btn{width:100%}.contato .links{align-items:stretch}.brand .nome{font-size:1.35rem}}
 </style>
 </head>
 <body>
-
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="n-marca"><polygon fill="#fff" points="840,136 1144,312 1144,412 916,286 916,624 840,624"/><polygon fill="#b29e84" points="1220,196 1300,196 1300,688 992,512 992,408 1220,534"/></g></defs></svg>
 <header>
-  <div class="wrap bar">
-    <a href="#inicio" class="brand" aria-label="NEXUS Inteligência de Negócios, início">
-      <img id="logo" class="oculto" alt="NEXUS">
-      <span id="nome" class="nome">NEXUS</span>
-      <span class="sub">Inteligência de Negócios</span>
-    </a>
-    <nav aria-label="Principal">
-      <ul>
-        <li><a href="#solucoes">Soluções</a></li>
-        <li><a href="#boardroom">Boardroom</a></li>
-        <li><a href="#metodo">Como trabalhamos</a></li>
-        <li><a href="#contato" class="btn btn-solid">Fale conosco</a></li>
-      </ul>
-    </nav>
-  </div>
+<div class="wrap bar">
+<a href="#inicio" class="brand" aria-label="NEXUS Inteligência de Negócios, início">
+<svg viewBox="836 132 468 560" aria-hidden="true"><use href="#n-marca"/></svg>
+<span class="txt"><span class="nome">NEXUS</span><span class="sub">Inteligência de Negócios</span></span>
+</a>
+<nav aria-label="Principal">
+<ul>
+<li><a href="#solucoes">Soluções</a></li>
+<li><a href="#boardroom">Boardroom</a></li>
+<li><a href="#metodo">Como trabalhamos</a></li>
+<li><a href="#contato" class="btn btn-bege">Fale conosco</a></li>
+</ul>
+</nav>
+</div>
 </header>
-
 <main id="inicio">
-
-  <div class="hero">
-    <div class="wrap grid">
-      <div>
-        <h1><span>Decidir melhor,</span><span>pagar o tributo justo,</span><span>crescer com segurança.</span></h1>
-        <p class="lead">A NEXUS atua ao lado do dono da empresa em planejamento tributário, recuperação tributária, controladoria e gestão financeira, transformando informação em decisão.</p>
-        <div class="acoes">
-          <a href="#contato" class="btn btn-solid">Agendar uma conversa</a>
-          <a href="#solucoes" class="btn btn-line">Conhecer as soluções</a>
-        </div>
-      </div>
-      <aside aria-label="Atalhos para as soluções">
-        <p class="indice-titulo">Como podemos ajudar</p>
-        <ul class="indice">
-          <li><a href="#solucoes"><span>Planejamento tributário<small>Pagar apenas o que a lei exige</small></span></a></li>
-          <li><a href="#solucoes"><span>Recuperação tributária<small>Tributos pagos a maior</small></span></a></li>
-          <li><a href="#solucoes"><span>Controladoria e gestão financeira<small>Caixa, resultado e indicadores</small></span></a></li>
-          <li><a href="#solucoes"><span>Estratégia e governança<small>Metas, rotinas de decisão e conselho</small></span></a></li>
-        </ul>
-      </aside>
-    </div>
-  </div>
-
-  <section id="solucoes" class="solucoes">
-    <div class="wrap">
-      <div class="topo">
-        <h2>Soluções para quem dirige a empresa</h2>
-        <p>Atendemos empresas de micro a grande porte. O foco é apoiar as decisões que mudam o resultado do negócio, não apenas cumprir obrigações.</p>
-      </div>
-      <div class="lista">
-        <article class="item">
-          <span class="linha-rubi" aria-hidden="true"></span>
-          <h3>Estratégia empresarial</h3>
-          <p>Diagnóstico do negócio, definição de metas, indicadores e plano de ação para crescer com margem e previsibilidade.</p>
-        </article>
-        <article class="item">
-          <span class="linha-rubi" aria-hidden="true"></span>
-          <h3>Governança e conselho administrativo</h3>
-          <p>Estruturação de rotinas de decisão, definição de papéis entre sócios e gestores, apoio à formação do conselho.</p>
-        </article>
-        <article class="item">
-          <span class="linha-rubi" aria-hidden="true"></span>
-          <h3>Planejamento tributário</h3>
-          <p>Escolha do regime mais vantajoso, estrutura societária adequada, projeção de resultado e preparação da empresa para a Reforma Tributária.</p>
-        </article>
-        <article class="item">
-          <span class="linha-rubi" aria-hidden="true"></span>
-          <h3>Recuperação tributária</h3>
-          <p>Levantamento de tributos pagos a maior nos últimos anos, com condução dos pedidos de restituição ou compensação cabíveis.</p>
-        </article>
-        <article class="item">
-          <span class="linha-rubi" aria-hidden="true"></span>
-          <h3>Controladoria e gestão financeira</h3>
-          <p>Fluxo de caixa, DRE gerencial, indicadores, controle de contas a pagar e a receber, com a rotina financeira executada por nossa equipe quando você preferir terceirizar.</p>
-        </article>
-        <article class="item">
-          <span class="linha-rubi" aria-hidden="true"></span>
-          <h3>Estrutura societária e holdings</h3>
-          <p>Reorganizações, entrada ou saída de sócios, holdings patrimoniais ou familiares, pensando em proteção e sucessão.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="boardroom" class="boardroom">
-    <div class="wrap dupla">
-      <div>
-        <h2>Boardroom, uma mesa de decisão estratégica a serviço da sua empresa.</h2>
-        <p>Em vez de contratar um projeto pontual, você conta com uma equipe operando a rotina nos bastidores. Um responsável acompanha estratégia, finanças e tributos todo mês, apresenta os resultados aos sócios e define com vocês os próximos passos.</p>
-        <a href="#contato" class="btn btn-solid">Quero conhecer o Boardroom</a>
-      </div>
-      <ul class="inclui" aria-label="O que o Boardroom inclui">
-        <li>Reunião periódica de resultados com sócios e diretoria</li>
-        <li>Metas e indicadores definidos sob medida para o seu negócio</li>
-        <li>Governança: pautas, rituais e acompanhamento das decisões</li>
-        <li>Visão tributária e financeira contínua, não apenas na hora do imposto</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="metodo">
-    <div class="wrap">
-      <div class="topo">
-        <h2>Como trabalhamos</h2>
-        <p>Um caminho simples, que começa entendendo a empresa antes de propor qualquer coisa.</p>
-      </div>
-      <div class="passos">
-        <div class="passo">
-          <h3>Diagnóstico</h3>
-          <p>Conversamos com você, analisamos números, estrutura societária, carga tributária. Depois apontamos onde há risco e onde há oportunidade.</p>
-        </div>
-        <div class="passo">
-          <h3>Plano e execução</h3>
-          <p>Definimos o que será feito, por quem, até quando, com responsável e data para cada ação.</p>
-        </div>
-        <div class="passo">
-          <h3>Acompanhamento</h3>
-          <p>Você recebe resultados claros e periódicos, decide com base em dados, não em palpite.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="base" aria-label="Contabilidade">
-    <div class="wrap linha">
-      <h2>E a contabilidade? Também cuidamos da base.</h2>
-      <p>Escrituração, apuração de impostos, obrigações acessórias, folha e fechamentos mensais. É a fundação que sustenta as decisões acima, executada com conferência para evitar divergências antes que virem problema.</p>
-    </div>
-  </section>
-
-  <section id="contato" class="contato">
-    <div class="wrap">
-      <div class="dupla">
-        <div>
-          <h2>Vamos conversar sobre a sua empresa?</h2>
-          <p>Conte rapidamente o que você faz e o que precisa resolver. Respondemos para combinar uma conversa sem compromisso.</p>
-        </div>
-        <div class="links">
-          <a id="btn-whats" class="btn btn-white oculto" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
-          <a id="btn-email" class="btn btn-white-line" href="#">contato@nexusin.com.br</a>
-          <p class="end">Rua 24 de Maio, 275, Centro, Pinhais, PR</p>
-        </div>
-      </div>
-      <div class="marca-grande" aria-hidden="true">NEXUS</div>
-    </div>
-  </section>
-
+<div class="hero"><svg class="n-fundo" viewBox="836 132 468 560" aria-hidden="true"><use href="#n-marca"/></svg>
+<div class="wrap grid">
+<div>
+<h1><span>Decidir melhor,</span><span>pagar o tributo justo,</span><span>crescer com segurança.</span></h1>
+<p class="lead">A NEXUS atua ao lado do dono da empresa em planejamento tributário, recuperação tributária, controladoria e gestão financeira, transformando informação em decisão.</p>
+<div class="acoes">
+<a href="#contato" class="btn btn-bege">Agendar uma conversa</a>
+<a href="#solucoes" class="btn btn-linha">Conhecer as soluções</a>
+</div>
+</div>
+<aside aria-label="Atalhos para as soluções">
+<p class="indice-titulo">Como podemos ajudar</p>
+<ul class="indice">
+<li><a href="#solucoes"><span>Planejamento tributário<small>Pagar apenas o que a lei exige</small></span></a></li>
+<li><a href="#solucoes"><span>Recuperação tributária<small>Tributos pagos a maior</small></span></a></li>
+<li><a href="#solucoes"><span>Controladoria e gestão financeira<small>Caixa, resultado e indicadores</small></span></a></li>
+<li><a href="#solucoes"><span>Estratégia e governança<small>Metas, rotinas de decisão e conselho</small></span></a></li>
+</ul>
+</aside>
+</div>
+</div>
+<section id="solucoes" class="solucoes">
+<div class="wrap">
+<div class="topo">
+<h2>Soluções para quem dirige a empresa</h2>
+<p>Atendemos empresas de micro a grande porte. O foco é apoiar as decisões que mudam o resultado do negócio, não apenas cumprir obrigações.</p>
+</div>
+<div class="lista">
+<article class="item">
+<span class="traco" aria-hidden="true"></span>
+<h3>Estratégia empresarial</h3>
+<p>Diagnóstico do negócio, definição de metas, indicadores e plano de ação para crescer com margem e previsibilidade.</p>
+</article>
+<article class="item">
+<span class="traco" aria-hidden="true"></span>
+<h3>Governança e conselho administrativo</h3>
+<p>Estruturação de rotinas de decisão, definição de papéis entre sócios e gestores, apoio à formação do conselho.</p>
+</article>
+<article class="item">
+<span class="traco" aria-hidden="true"></span>
+<h3>Planejamento tributário</h3>
+<p>Escolha do regime mais vantajoso, estrutura societária adequada, projeção de resultado e preparação da empresa para a Reforma Tributária.</p>
+</article>
+<article class="item">
+<span class="traco" aria-hidden="true"></span>
+<h3>Recuperação tributária</h3>
+<p>Levantamento de tributos pagos a maior nos últimos anos, com condução dos pedidos de restituição ou compensação cabíveis.</p>
+</article>
+<article class="item">
+<span class="traco" aria-hidden="true"></span>
+<h3>Controladoria e gestão financeira</h3>
+<p>Fluxo de caixa, DRE gerencial, indicadores, controle de contas a pagar e a receber, com a rotina financeira executada por nossa equipe quando você preferir terceirizar.</p>
+</article>
+<article class="item">
+<span class="traco" aria-hidden="true"></span>
+<h3>Estrutura societária e holdings</h3>
+<p>Reorganizações, entrada ou saída de sócios, holdings patrimoniais ou familiares, pensando em proteção e sucessão.</p>
+</article>
+</div>
+</div>
+</section>
+<section id="boardroom" class="boardroom">
+<div class="wrap dupla">
+<div>
+<h2>Boardroom, uma mesa de decisão estratégica a serviço da sua empresa.</h2>
+<p>Em vez de contratar um projeto pontual, você conta com uma equipe operando a rotina nos bastidores. Um responsável acompanha estratégia, finanças e tributos todo mês, apresenta os resultados aos sócios e define com vocês os próximos passos.</p>
+<a href="#contato" class="btn btn-bege">Quero conhecer o Boardroom</a>
+</div>
+<ul class="inclui" aria-label="O que o Boardroom inclui">
+<li>Reunião periódica de resultados com sócios e diretoria</li>
+<li>Metas e indicadores definidos sob medida para o seu negócio</li>
+<li>Governança: pautas, rituais e acompanhamento das decisões</li>
+<li>Visão tributária e financeira contínua, não apenas na hora do imposto</li>
+</ul>
+</div>
+</section>
+<section id="metodo">
+<div class="wrap">
+<div class="topo">
+<h2>Como trabalhamos</h2>
+<p>Um caminho simples, que começa entendendo a empresa antes de propor qualquer coisa.</p>
+</div>
+<div class="passos">
+<div class="passo">
+<h3>Diagnóstico</h3>
+<p>Conversamos com você, analisamos números, estrutura societária, carga tributária. Depois apontamos onde há risco e onde há oportunidade.</p>
+</div>
+<div class="passo">
+<h3>Plano e execução</h3>
+<p>Definimos o que será feito, por quem, até quando, com responsável e data para cada ação.</p>
+</div>
+<div class="passo">
+<h3>Acompanhamento</h3>
+<p>Você recebe resultados claros e periódicos, decide com base em dados, não em palpite.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="base" aria-label="Contabilidade">
+<div class="wrap linha">
+<h2>E a contabilidade? Também cuidamos da base.</h2>
+<p>Escrituração, apuração de impostos, obrigações acessórias, folha e fechamentos mensais. É a fundação que sustenta as decisões acima, executada com conferência para evitar divergências antes que virem problema.</p>
+</div>
+</section>
+<section id="contato" class="contato">
+<div class="wrap">
+<div class="dupla">
+<div>
+<h2>Vamos conversar sobre a sua empresa?</h2>
+<p>Conte rapidamente o que você faz e o que precisa resolver. Respondemos para combinar uma conversa sem compromisso.</p>
+</div>
+<div class="links">
+<a id="btn-whats" class="btn btn-white oculto" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+<a id="btn-email" class="btn btn-white-line" href="#">Enviar mensagem</a>
+<p class="end">Rua 24 de Maio, 275, Centro, Pinhais, PR</p>
+</div>
+</div>
+</div>
+</section>
 </main>
-
 <footer>
-  <div class="wrap linha">
-    <div><strong>NEXUS</strong> Inteligência de Negócios Ltda<br>CNPJ 62.454.677/0001-57</div>
-    <div>Rua 24 de Maio, 275, Centro, Pinhais, PR<br><span id="ano"></span> NEXUS. Todos os direitos reservados.</div>
-  </div>
+<div class="wrap linha">
+<div><strong>NEXUS</strong> Inteligência de Negócios Ltda<br>CNPJ 62.454.677/0001-57</div>
+<div>Rua 24 de Maio, 275, Centro, Pinhais, PR<br><span id="ano"></span> NEXUS. Todos os direitos reservados.</div>
+</div>
 </footer>
-
 <script>
-/* Edite aqui antes de publicar.
-   email: endereço exibido no site.
-   whatsapp: somente números, com 55 e DDD. Vazio esconde o botão.
-   logo: caminho da imagem do logo (ex: "assets/logo-n.png"). Vazio mostra o nome em texto. */
+/* whatsapp: somente números com 55 e DDD.
+formulario: link do Google Forms. Se vazio, o botão abre o e-mail. */
 var NEXUS = {
-  email: "contato@nexusin.com.br",
-  whatsapp: "5541998952053",
-  logo: ""
+email: "roger@nexusin.com.br",
+whatsapp: "5541998952053",
+formulario: ""
 };
 (function () {
-  var e = document.getElementById("btn-email");
-  e.href = "mailto:" + NEXUS.email;
-  e.textContent = NEXUS.email;
-  if (NEXUS.whatsapp) {
-    var w = document.getElementById("btn-whats");
-    w.href = "https://wa.me/" + NEXUS.whatsapp + "?text=" + encodeURIComponent("Olá, vim pelo site da NEXUS e gostaria de conversar.");
-    w.classList.remove("oculto");
-  }
-  if (NEXUS.logo) {
-    var l = document.getElementById("logo");
-    l.src = NEXUS.logo;
-    l.classList.remove("oculto");
-    document.getElementById("nome").classList.add("oculto");
-  }
-  document.getElementById("ano").textContent = "© " + new Date().getFullYear();
+var e = document.getElementById("btn-email");
+if (NEXUS.formulario) { e.href = NEXUS.formulario; e.target = "_blank"; e.rel = "noopener"; }
+else { e.href = "mailto:" + NEXUS.email; }
+if (NEXUS.whatsapp) {
+var w = document.getElementById("btn-whats");
+w.href = "https://wa.me/" + NEXUS.whatsapp + "?text=" + encodeURIComponent("Olá, vim pelo site da NEXUS e gostaria de conversar.");
+w.classList.remove("oculto");
+}
+document.getElementById("ano").textContent = "© " + new Date().getFullYear();
 })();
 </script>
 </body>
