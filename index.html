@@ -153,6 +153,67 @@ footer .cols{grid-template-columns:1fr 1fr}
 .btn{width:100%}
 footer .cols{grid-template-columns:1fr}
 .brand .nome{font-size:1.25rem}.brand .sub{font-size:.66rem}}
+
+/* v3 */
+.palco{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,5vw,5rem);align-items:stretch}
+.srvlista{display:flex;flex-direction:column;border-bottom:1px solid var(--linha)}
+.srv{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.35rem 0;border-top:1px solid var(--linha);font-family:var(--serif);font-size:clamp(1.3rem,2vw,1.7rem);font-weight:300;color:var(--suave);line-height:1.2;transition:color .3s,padding .3s}
+.srv::after{content:"";width:28px;height:1px;background:var(--bege);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.srv:hover{color:var(--floresta)}
+.srv.on{color:var(--floresta);padding-left:1rem;border-top-color:var(--bege)}
+.srv.on::after{transform:scaleX(1)}
+.srv:focus-visible{outline:3px solid var(--bege);outline-offset:2px}
+.slides{position:relative;min-height:560px;border-radius:2px;overflow:hidden;background:var(--noite)}
+.slide{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;transition:opacity .6s ease,visibility .6s}
+.slide.on{opacity:1;visibility:visible}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 6s ease}
+.slide.on img{transform:scale(1)}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,36,34,0) 30%,rgba(8,36,34,.92) 100%)}
+.slide figcaption{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:clamp(1.5rem,3vw,2.6rem);color:#fff}
+.slide h3{color:#fff;font-weight:300;font-size:clamp(1.7rem,2.6vw,2.3rem);margin-bottom:.7rem}
+.slide p{color:rgba(240,255,234,.88);font-size:1rem;max-width:48ch}
+.slide .btn{margin-top:1.4rem;min-height:46px;padding:.6rem 1.5rem;font-size:.92rem}
+.banda{position:relative;overflow:hidden;padding:clamp(6rem,14vw,12rem) 0;background:var(--noite);isolation:isolate}
+.banda>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.banda::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,36,34,.94),rgba(8,36,34,.7));z-index:-1}
+.banda .marca-grande{position:absolute;right:4%;top:50%;transform:translateY(-50%);height:130%;width:auto;opacity:.07;z-index:-1}
+.banda blockquote{font-family:var(--serif);font-weight:300;font-size:clamp(2rem,4.6vw,3.9rem);line-height:1.12;color:#fff;max-width:18em;letter-spacing:-.015em;border-left:2px solid var(--bege);padding-left:clamp(1.2rem,3vw,2.4rem)}
+.banda .assina{display:block;margin:1.6rem 0 0 calc(2px + clamp(1.2rem,3vw,2.4rem));color:var(--bege-claro);font-size:.95rem}
+.boardroom .fotos{position:relative;padding:0 0 18% 0}
+.boardroom .foto.grande{aspect-ratio:4/5;width:82%}
+.boardroom .foto.pequena{position:absolute;right:0;bottom:0;width:52%;aspect-ratio:1/1;border:8px solid var(--noite)}
+.metodo{padding:0 0 clamp(4.5rem,9vw,8rem)}
+.topo-foto{position:relative;overflow:hidden;padding:clamp(5rem,10vw,8rem) 0 clamp(8rem,14vw,12rem);background:var(--noite);isolation:isolate}
+.topo-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.topo-foto .veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,36,34,.88),rgba(23,90,87,.78));z-index:-1}
+.topo-foto h2{color:#fff}
+.topo-foto p{margin-top:1.2rem;color:rgba(240,255,234,.85)}
+.metodo .passos{margin-top:calc(-1 * clamp(4rem,8vw,6.5rem));position:relative;background:#fff;box-shadow:0 30px 60px -30px rgba(8,36,34,.45);padding:clamp(2rem,4vw,3.5rem);gap:clamp(1.5rem,4vw,4rem)}
+.metodo .passo{border-top:0;padding-top:0;position:relative}
+.metodo .passo+.passo::after{content:"";position:absolute;left:calc(-1 * clamp(.75rem,2vw,2rem));top:0;bottom:0;width:1px;background:var(--linha)}
+.sobre .duplafoto{position:relative;aspect-ratio:1/1.05;margin:0 8% 0 0}
+.sobre .duplafoto img{position:absolute;object-fit:cover;border-radius:2px}
+.sobre .f1{top:0;right:0;width:78%;height:72%}
+.sobre .f2{left:0;bottom:0;width:48%;height:46%;border:8px solid var(--marfim)}
+.sobre .moldura{position:absolute;top:6%;right:-6%;width:78%;height:72%;border:2px solid var(--bege);border-radius:2px}
+.pilares{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem;padding-top:1.6rem;border-top:1px solid var(--linha)}
+.pilares dt{font-family:var(--serif);font-size:1.4rem;color:var(--floresta)}
+.pilares dd{font-size:.9rem;color:var(--suave);margin-top:.2rem}
+.contato{position:relative;isolation:isolate;overflow:hidden}
+.contato .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.contato::before{content:"";position:absolute;inset:0;background:rgba(15,68,66,.93);z-index:-1}
+@media (max-width:980px){
+.palco{grid-template-columns:1fr}
+.srvlista{flex-direction:row;overflow-x:auto;border-bottom:0;gap:1.4rem;scrollbar-width:none}
+.srv{white-space:nowrap;padding:.9rem 0;border-top:0;border-bottom:2px solid transparent;font-size:1.2rem}
+.srv.on{padding-left:0;border-bottom-color:var(--bege)}
+.srv::after{display:none}
+.slides{min-height:500px}
+.banda .marca-grande{height:90%;right:-20%}
+.boardroom .fotos{max-width:520px}
+.sobre .duplafoto{max-width:520px}
+.pilares{grid-template-columns:1fr}
+.metodo .passo+.passo::after{display:none}}
 </style>
 </head>
 <body>
@@ -199,52 +260,40 @@ footer .cols{grid-template-columns:1fr}
 </div>
 <section id="solucoes" class="solucoes">
 <div class="wrap">
-<div class="cab">
-<h2>Soluções para quem dirige a empresa</h2>
-<p>O foco é apoiar as decisões que mudam o resultado do negócio, não apenas cumprir obrigações.</p>
+<div class="cab"><h2>Soluções para quem dirige a empresa</h2><p>O foco é apoiar as decisões que mudam o resultado do negócio, não apenas cumprir obrigações.</p></div>
+<div class="palco">
+<div class="srvlista" role="tablist" aria-label="Soluções">
+<button type="button" class="srv on" data-i="0" aria-selected="true"><span>Estratégia empresarial</span></button>
+<button type="button" class="srv" data-i="1" aria-selected="false"><span>Governança e conselho administrativo</span></button>
+<button type="button" class="srv" data-i="2" aria-selected="false"><span>Planejamento tributário</span></button>
+<button type="button" class="srv" data-i="3" aria-selected="false"><span>Recuperação tributária</span></button>
+<button type="button" class="srv" data-i="4" aria-selected="false"><span>Controladoria e gestão financeira</span></button>
+<button type="button" class="srv" data-i="5" aria-selected="false"><span>Estrutura societária e holdings</span></button>
+<button type="button" class="srv" data-i="6" aria-selected="false"><span>Contabilidade</span></button>
 </div>
-<div class="lista">
-<article class="item">
-<h3>Estratégia empresarial</h3>
-<p>Diagnóstico do negócio, definição de metas, indicadores e plano de ação para crescer com margem e previsibilidade.</p>
-<a href="#contato">Saber mais</a>
-</article>
-<article class="item">
-<h3>Governança e conselho administrativo</h3>
-<p>Estruturação de rotinas de decisão, definição de papéis entre sócios e gestores, apoio à formação do conselho.</p>
-<a href="#contato">Saber mais</a>
-</article>
-<article class="item">
-<h3>Planejamento tributário</h3>
-<p>Escolha do regime mais vantajoso, estrutura societária adequada, projeção de resultado e preparação da empresa para a Reforma Tributária.</p>
-<a href="#contato">Saber mais</a>
-</article>
-<article class="item">
-<h3>Recuperação tributária</h3>
-<p>Levantamento de tributos pagos a maior nos últimos anos, com condução dos pedidos de restituição ou compensação cabíveis.</p>
-<a href="#contato">Saber mais</a>
-</article>
-<article class="item">
-<h3>Controladoria e gestão financeira</h3>
-<p>Fluxo de caixa, DRE gerencial, indicadores, controle de contas a pagar e a receber, com a rotina financeira executada por nossa equipe quando você preferir terceirizar.</p>
-<a href="#contato">Saber mais</a>
-</article>
-<article class="item">
-<h3>Estrutura societária e holdings</h3>
-<p>Reorganizações, entrada ou saída de sócios, holdings patrimoniais ou familiares, pensando em proteção e sucessão.</p>
-<a href="#contato">Saber mais</a>
-</article>
-<article class="item">
-<h3>Contabilidade</h3>
-<p>Escrituração, apuração de impostos, obrigações acessórias, folha e fechamentos mensais, executados com conferência para evitar divergências antes que virem problema.</p>
-<a href="#contato">Saber mais</a>
-</article>
+<div class="slides">
+<figure class="slide on" data-i="0"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1400&q=80" alt="Reunião de planejamento com anotações e notebook"><figcaption><h3>Estratégia empresarial</h3><p>Diagnóstico do negócio, definição de metas, indicadores e plano de ação para crescer com margem e previsibilidade.</p><a href="#contato" class="btn btn-bege">Falar sobre este serviço</a></figcaption></figure>
+<figure class="slide" data-i="1"><img src="https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=1400&q=80" alt="Sala de reuniões do conselho" loading="lazy"><figcaption><h3>Governança e conselho administrativo</h3><p>Estruturação de rotinas de decisão, definição de papéis entre sócios e gestores, apoio à formação do conselho.</p><a href="#contato" class="btn btn-bege">Falar sobre este serviço</a></figcaption></figure>
+<figure class="slide" data-i="2"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1400&q=80" alt="Documentos fiscais e calculadora sobre a mesa" loading="lazy"><figcaption><h3>Planejamento tributário</h3><p>Escolha do regime mais vantajoso, estrutura societária adequada, projeção de resultado e preparação da empresa para a Reforma Tributária.</p><a href="#contato" class="btn btn-bege">Falar sobre este serviço</a></figcaption></figure>
+<figure class="slide" data-i="3"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=80" alt="Assinatura de documento" loading="lazy"><figcaption><h3>Recuperação tributária</h3><p>Levantamento de tributos pagos a maior nos últimos anos, com condução dos pedidos de restituição ou compensação cabíveis.</p><a href="#contato" class="btn btn-bege">Falar sobre este serviço</a></figcaption></figure>
+<figure class="slide" data-i="4"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1400&q=80" alt="Painel de indicadores financeiros em um notebook" loading="lazy"><figcaption><h3>Controladoria e gestão financeira</h3><p>Fluxo de caixa, DRE gerencial, indicadores, controle de contas a pagar e a receber, com a rotina financeira executada por nossa equipe quando você preferir terceirizar.</p><a href="#contato" class="btn btn-bege">Falar sobre este serviço</a></figcaption></figure>
+<figure class="slide" data-i="5"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1400&q=80" alt="Aperto de mãos entre sócios" loading="lazy"><figcaption><h3>Estrutura societária e holdings</h3><p>Reorganizações, entrada ou saída de sócios, holdings patrimoniais ou familiares, pensando em proteção e sucessão.</p><a href="#contato" class="btn btn-bege">Falar sobre este serviço</a></figcaption></figure>
+<figure class="slide" data-i="6"><img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?auto=format&fit=crop&w=1400&q=80" alt="Gráficos de resultado na tela" loading="lazy"><figcaption><h3>Contabilidade</h3><p>Escrituração, apuração de impostos, obrigações acessórias, folha e fechamentos mensais, executados com conferência para evitar divergências antes que virem problema.</p><a href="#contato" class="btn btn-bege">Falar sobre este serviço</a></figcaption></figure>
+</div>
 </div>
 </div>
 </section>
+<section class="banda" aria-label="Nossa visão">
+<img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80" alt="Edifícios corporativos vistos de baixo" loading="lazy">
+<svg class="marca-grande" viewBox="836 132 468 560" aria-hidden="true"><use href="#n-marca"/></svg>
+<div class="wrap"><blockquote>Uma empresa bem estruturada paga o tributo que deve, nem um centavo a mais.</blockquote><span class="assina">NEXUS Inteligência de Negócios</span></div>
+</section>
 <section id="boardroom" class="boardroom">
 <div class="wrap dupla">
-<div class="foto"><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1000&q=80" alt="Reunião de trabalho ao redor de uma mesa" loading="lazy"></div>
+<div class="fotos">
+<div class="foto grande"><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1000&q=80" alt="Reunião de trabalho ao redor de uma mesa" loading="lazy"></div>
+<div class="foto pequena"><img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=700&q=80" alt="Apresentação de resultados para a equipe" loading="lazy"></div>
+</div>
 <div>
 <span class="filete" aria-hidden="true"></span>
 <h2>Boardroom, uma mesa de decisão estratégica a serviço da sua empresa.</h2>
@@ -259,25 +308,13 @@ footer .cols{grid-template-columns:1fr}
 </div>
 </div>
 </section>
-<section id="metodo">
+<section id="metodo" class="metodo">
+<div class="topo-foto"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1800&q=80" alt="Equipe trabalhando junta em notebooks" loading="lazy"><div class="veu"></div><div class="wrap"><h2>Como trabalhamos</h2><p>Um caminho simples, que começa entendendo a empresa antes de propor qualquer coisa.</p></div></div>
 <div class="wrap">
-<div class="cab">
-<h2>Como trabalhamos</h2>
-<p>Um caminho simples, que começa entendendo a empresa antes de propor qualquer coisa.</p>
-</div>
 <div class="passos">
-<div class="passo">
-<h3>Diagnóstico</h3>
-<p>Conversamos com você, analisamos números, estrutura societária, carga tributária. Depois apontamos onde há risco e onde há oportunidade.</p>
-</div>
-<div class="passo">
-<h3>Plano e execução</h3>
-<p>Definimos o que será feito, por quem, até quando, com responsável e data para cada ação.</p>
-</div>
-<div class="passo">
-<h3>Acompanhamento</h3>
-<p>Você recebe resultados claros e periódicos, decide com base em dados, não em palpite.</p>
-</div>
+<div class="passo"><h3>Diagnóstico</h3><p>Conversamos com você, analisamos números, estrutura societária, carga tributária. Depois apontamos onde há risco e onde há oportunidade.</p></div>
+<div class="passo"><h3>Plano e execução</h3><p>Definimos o que será feito, por quem, até quando, com responsável e data para cada ação.</p></div>
+<div class="passo"><h3>Acompanhamento</h3><p>Você recebe resultados claros e periódicos, decide com base em dados, não em palpite.</p></div>
 </div>
 </div>
 </section>
@@ -287,12 +324,22 @@ footer .cols{grid-template-columns:1fr}
 <h2>Estratégia, tributos e finanças na mesma mesa.</h2>
 <p>A NEXUS Inteligência de Negócios é uma consultoria e assessoria empresarial com sede em Pinhais, no Paraná. Trabalhamos com donos e sócios de empresas de micro a grande porte que querem decidir com números, pagar o tributo correto e ter uma rotina financeira organizada.</p>
 <p>Nossa equipe reúne experiência em contabilidade, tributos e gestão, e acompanha cada cliente de perto, do diagnóstico à rotina mensal.</p>
+<dl class="pilares">
+<div><dt>Tributário</dt><dd>Planejamento e recuperação</dd></div>
+<div><dt>Financeiro</dt><dd>Controladoria e BPO</dd></div>
+<div><dt>Estratégico</dt><dd>Governança e Boardroom</dd></div>
+</dl>
 <div class="lema">Diagnosticar, decidir, acompanhar.</div>
 </div>
-<div class="foto"><img src="https://images.unsplash.com/photo-1573164574511-73c773193279?auto=format&fit=crop&w=1100&q=80" alt="Equipe reunida em sala de trabalho" loading="lazy"></div>
+<div class="duplafoto">
+<div class="moldura"></div>
+<img class="f1" src="https://images.unsplash.com/photo-1573164574511-73c773193279?auto=format&fit=crop&w=1000&q=80" alt="Equipe reunida em sala de trabalho" loading="lazy">
+<img class="f2" src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=700&q=80" alt="Executivo ajustando o paletó" loading="lazy">
+</div>
 </div>
 </section>
 <section id="contato" class="contato">
+<img class="bg" src="https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&fit=crop&w=1800&q=80" alt="" loading="lazy">
 <div class="wrap dupla">
 <div class="esq">
 <h2>Vamos conversar sobre a sua empresa?</h2>
@@ -363,6 +410,10 @@ var t = "Olá, vim pelo site da NEXUS.\n" +
 (f.msg.value ? "Sobre a empresa: " + f.msg.value : "");
 window.open("https://wa.me/" + NEXUS.whatsapp + "?text=" + encodeURIComponent(t), "_blank", "noopener");
 });
+
+(function(){var b=document.querySelectorAll(".srv"),sl=document.querySelectorAll(".slide");
+function go(i){b.forEach(function(x,k){x.classList.toggle("on",k==i);x.setAttribute("aria-selected",k==i)});sl.forEach(function(x,k){x.classList.toggle("on",k==i)})}
+b.forEach(function(x,i){x.setAttribute("role","tab");x.addEventListener("mouseenter",function(){if(matchMedia("(hover:hover)").matches)go(i)});x.addEventListener("click",function(){go(i)});x.addEventListener("focus",function(){go(i)})});})();
 </script>
 </body>
 </html>
