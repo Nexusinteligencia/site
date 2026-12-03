@@ -103,6 +103,23 @@ nav li:not(:last-child){display:none}
 .n-fundo{height:90%;right:-25%}
 .brand .sub{font-size:.7rem}}
 @media (max-width:520px){.btn{width:100%}.contato .links{align-items:stretch}.brand .nome{font-size:1.35rem}}
+.contato .dupla{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start}
+.form{background:var(--menta);color:var(--texto);border-radius:8px;padding:clamp(1.5rem,3vw,2.5rem);display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form .topo-form{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.4rem 1rem}
+.form h3{font-size:1.6rem;color:var(--teal)}
+.form .nota{font-size:.9rem;color:var(--suave)}
+.form .campo{display:flex;flex-direction:column;gap:.35rem}
+.form .campo.cheio,.form .aceite,.form .btn{grid-column:1/-1}
+.form label{font-size:.9rem;font-weight:600;color:var(--teal)}
+.form input,.form select,.form textarea{width:100%;font:400 1rem/1.4 var(--sans);color:var(--texto);background:#fff;border:1.5px solid var(--linha);border-radius:6px;padding:.85rem 1rem;min-height:50px}
+.form textarea{min-height:130px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:3px solid var(--bege);outline-offset:1px;border-color:var(--teal)}
+.form .aceite{display:flex;gap:.7rem;align-items:flex-start;font-size:.9rem;color:var(--suave)}
+.form .aceite input{width:20px;min-height:20px;margin-top:.2rem;accent-color:var(--teal)}
+.form .btn{width:100%;font-size:1.05rem}
+.contato .alt{margin-top:1.4rem;font-size:.95rem;color:var(--menta)}
+.contato .alt a{color:#fff}
+@media (max-width:900px){.contato .dupla{grid-template-columns:1fr}.form{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -234,10 +251,18 @@ nav li:not(:last-child){display:none}
 <h2>Vamos conversar sobre a sua empresa?</h2>
 <p>Conte rapidamente o que você faz e o que precisa resolver. Respondemos para combinar uma conversa sem compromisso.</p>
 </div>
-<div class="links">
-<a id="btn-whats" class="btn btn-white oculto" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
-<a id="btn-email" class="btn btn-white-line" href="#">Enviar mensagem</a>
-<p class="end">Rua 24 de Maio, 275, Centro, Pinhais, PR</p>
+<div>
+<form class="form" id="form-contato" novalidate>
+<div class="topo-form"><h3>Envie sua mensagem</h3><span class="nota">resposta pelo WhatsApp</span></div>
+<div class="campo"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
+<div class="campo"><label for="f-tel">Telefone / WhatsApp</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required></div>
+<div class="campo"><label for="f-mail">Seu e-mail</label><input id="f-mail" name="mail" type="email" autocomplete="email"></div>
+<div class="campo"><label for="f-serv">Qual serviço você procura?</label><select id="f-serv" name="serv" required><option value="">Selecione</option><option>Estratégia empresarial</option><option>Governança e conselho administrativo</option><option>Planejamento tributário</option><option>Recuperação tributária</option><option>Controladoria e gestão financeira</option><option>Estrutura societária e holdings</option><option>Contabilidade</option><option>Boardroom</option><option>Outro assunto</option></select></div>
+<div class="campo cheio"><label for="f-msg">Conte um pouco sobre sua empresa</label><textarea id="f-msg" name="msg"></textarea></div>
+<label class="aceite"><input type="checkbox" id="f-ok" required><span>Concordo em enviar estes dados à NEXUS para retorno do contato.</span></label>
+<button type="submit" class="btn btn-bege">Enviar mensagem</button>
+</form>
+<p class="alt">Prefere e-mail? Escreva para <a href="mailto:roger@nexusin.com.br">roger@nexusin.com.br</a>. Estamos na Rua 24 de Maio, 275, Centro, Pinhais, PR.</p>
 </div>
 </div>
 </div>
@@ -250,24 +275,20 @@ nav li:not(:last-child){display:none}
 </div>
 </footer>
 <script>
-/* whatsapp: somente números com 55 e DDD.
-formulario: link do Google Forms. Se vazio, o botão abre o e-mail. */
-var NEXUS = {
-email: "roger@nexusin.com.br",
-whatsapp: "5541998952053",
-formulario: ""
-};
-(function () {
-var e = document.getElementById("btn-email");
-if (NEXUS.formulario) { e.href = NEXUS.formulario; e.target = "_blank"; e.rel = "noopener"; }
-else { e.href = "mailto:" + NEXUS.email; }
-if (NEXUS.whatsapp) {
-var w = document.getElementById("btn-whats");
-w.href = "https://wa.me/" + NEXUS.whatsapp + "?text=" + encodeURIComponent("Olá, vim pelo site da NEXUS e gostaria de conversar.");
-w.classList.remove("oculto");
-}
+var NEXUS = { whatsapp: "5541998952053" };
 document.getElementById("ano").textContent = "© " + new Date().getFullYear();
-})();
+document.getElementById("form-contato").addEventListener("submit", function (ev) {
+  ev.preventDefault();
+  var f = ev.target;
+  if (!f.reportValidity()) return;
+  var t = "Olá, vim pelo site da NEXUS.\n" +
+    "Nome: " + f.nome.value + "\n" +
+    "Telefone: " + f.tel.value + "\n" +
+    (f.mail.value ? "E-mail: " + f.mail.value + "\n" : "") +
+    "Serviço: " + f.serv.value + "\n" +
+    (f.msg.value ? "Sobre a empresa: " + f.msg.value : "");
+  window.open("https://wa.me/" + NEXUS.whatsapp + "?text=" + encodeURIComponent(t), "_blank", "noopener");
+});
 </script>
 </body>
 </html>
