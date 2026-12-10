@@ -270,6 +270,14 @@ footer .cols{grid-template-columns:1fr}
 @media (max-width:980px){.cli{flex-basis:calc((100% - var(--g))/2)}}
 @media (max-width:620px){.cli{flex-basis:82%}.seta{width:46px;height:46px}}
 </style>
+<style>
+#clientes .logo{height:180px;width:100%;display:flex;align-items:center;justify-content:center;border:1px solid var(--linha);border-radius:14px;overflow:hidden;background:#fff}
+#clientes .tile{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+#clientes .tile svg{display:block;max-width:92%;height:auto;overflow:hidden}
+#clientes .logo i{transform:scale(1.28)}
+#clientes .cli h3{text-align:center}
+@media (max-width:600px){#clientes .logo i{transform:scale(1.1)}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="n-marca"><polygon fill="#fff" points="840,136 1144,312 1144,412 916,286 916,624 840,624"/><polygon fill="#b29e84" points="1220,196 1300,196 1300,688 992,512 992,408 1220,534"/></g></defs></svg>
@@ -405,12 +413,13 @@ footer .cols{grid-template-columns:1fr}
 <article class="cli"><div class="logo"><i role="img" aria-label="Logo Ebema Caminhões" style="--x:38;--y:230;--w:238;--h:70"></i></div><h3>Ebema Caminhões</h3></article>
 <article class="cli"><div class="logo"><i role="img" aria-label="Logo William Equipamentos" style="--x:26;--y:319;--w:270;--h:78"></i></div><h3>William Equipamentos</h3></article>
 <article class="cli"><div class="logo"><i role="img" aria-label="Logo Grupo Ulguim" style="--x:44;--y:418;--w:226;--h:68"></i></div><h3>Grupo Ulguim</h3></article>
-<article class="cli"><div class="logo"><svg role="img" aria-label="Logo LW Joias" viewBox="280 300 410 320" width="102" height="80" style="max-width:100%;mix-blend-mode:multiply"><image href="WhatsApp%20Image%202026-12-10%20at%2014.46.27.jpeg" width="960" height="960"/></svg></div><h3>LW Joias</h3></article>
-<article class="cli"><div class="logo"><svg role="img" aria-label="Logo AF Redes e Telecom" viewBox="0 0 305 304" width="96" height="96" style="max-width:100%;border-radius:8px"><image href="1796924722324_image.png" width="305" height="304"/></svg></div><h3>AF Redes e Telecom</h3></article>
-<article class="cli"><div class="logo"><svg role="img" aria-label="Logo Tenutti's Logística" viewBox="180 280 1180 400" width="236" height="80" style="max-width:100%;border-radius:8px"><image href="WhatsApp%20Image%202026-12-10%20at%2014.44.42.jpeg" width="1536" height="1024"/></svg></div><h3>Tenutti's Logística</h3></article>
-<article class="cli"><div class="logo"><svg role="img" aria-label="Logo Arte Casa" viewBox="55 150 495 200" width="198" height="80" style="max-width:100%;border-radius:8px"><image href="1796924639903_image.png" width="603" height="480"/></svg></div><h3>Arte Casa</h3></article>
-<article class="cli"><div class="logo"><svg role="img" aria-label="Logo Techno Serv" viewBox="0 0 1254 1254" width="100" height="100" style="max-width:100%;border-radius:50%"><image href="WhatsApp%20Image%202026-12-10%20at%2014.43.14.jpeg" width="1254" height="1254"/></svg></div><h3>Techno Serv</h3></article>
-<article class="cli"><div class="logo"><svg role="img" aria-label="Logo Vanguard Securitizadora" viewBox="10 10 580 438" width="127" height="96" style="max-width:100%;"><image href="1796924905902_image.png" width="601" height="461"/></svg></div><h3>Vanguard Securitizadora</h3></article>
+<article class="cli"><div class="logo"><div class="tile" style="background:#f7f7f7"><svg role="img" aria-label="Logo LW Joias" viewBox="280 300 410 320" width="179" height="140"><image href="WhatsApp%20Image%202026-12-10%20at%2014.46.27.jpeg" width="960" height="960"/></svg></div></div><h3>LW Joias</h3></article>
+<article class="cli"><div class="logo"><div class="tile" style="background:#101a36"><svg role="img" aria-label="Logo AF Redes e Telecom" viewBox="0 0 305 304" width="157" height="156"><image href="1796924722324_image.png" width="305" height="304"/></svg></div></div><h3>AF Redes e Telecom</h3></article>
+<article class="cli"><div class="logo"><div class="tile" style="background:#000"><svg role="img" aria-label="Logo Tenutti's Logística" viewBox="190 285 1160 380" width="324" height="106"><image href="WhatsApp%20Image%202026-12-10%20at%2014.44.42.jpeg" width="1536" height="1024"/></svg></div></div><h3>Tenutti's Logística</h3></article>
+<article class="cli"><div class="logo"><div class="tile" style="background:#ed1d41"><svg role="img" aria-label="Logo Arte Casa" viewBox="60 150 485 190" width="311" height="122"><image href="1796924639903_image.png" width="603" height="480"/></svg></div></div><h3>Arte Casa</h3></article>
+<article class="cli"><div class="logo"><div class="tile" style="background:#000"><svg role="img" aria-label="Logo Techno Serv" viewBox="100 200 1060 600" width="290" height="164"><image href="WhatsApp%20Image%202026-12-10%20at%2014.43.14.jpeg" width="1254" height="1254"/></svg></div></div><h3>Techno Serv</h3></article>
+<article class="cli"><div class="logo"><div class="tile" style="background:#fff"><svg role="img" aria-label="Logo Vanguard Securitizadora" viewBox="10 10 580 438" width="209" height="158"><image href="1796924905902_image.png" width="601" height="461"/></svg></div></div><h3>Vanguard Securitizadora</h3></article>
+<article class="cli"><div class="logo"><div class="tile" style="background:#000"><svg role="img" aria-label="Logo Armi Tech" viewBox="30 20 1226 1240" width="156" height="158"><image href="WhatsApp%20Image%202026-12-10%20at%2014.53.30%201.jpeg" width="1286" height="1286"/></svg></div></div><h3>Armi Tech</h3></article>
 </div>
 <div class="prog" aria-hidden="true"><span id="cli-prog"></span></div>
 </div>
@@ -503,6 +512,28 @@ function prog(){var m=tr.scrollWidth-tr.clientWidth,w=tr.clientWidth/tr.scrollWi
 tr.addEventListener("scroll",prog,{passive:true});window.addEventListener("resize",prog);prog();
 tr.addEventListener("mouseenter",function(){hov=true});tr.addEventListener("mouseleave",function(){hov=false});tr.addEventListener("focusin",function(){hov=true});tr.addEventListener("focusout",function(){hov=false});
 if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(function(){if(!hov&&!document.hidden)prox()},4500);})();
+</script>
+<script>
+(function(){
+function novo(id){var e=document.getElementById(id);if(!e)return null;var c=e.cloneNode(true);e.replaceWith(c);return c;}
+var t=novo('cli-trilho'),ant=novo('cli-ant'),prox=novo('cli-prox'),barra=novo('cli-prog');
+if(!t)return;
+var itens=[].slice.call(t.querySelectorAll('.cli')),n=itens.length,i=0,parado=false,timer;
+itens.slice(0,3).forEach(function(c){var d=c.cloneNode(true);d.setAttribute('aria-hidden','true');t.appendChild(d);});
+function pos(k){var f=t.children;return f[k].offsetLeft-f[0].offsetLeft;}
+function ir(k,suave){t.style.scrollBehavior='auto';t.scrollTo({left:pos(k),behavior:suave?'smooth':'instant'});}
+function marca(){if(barra){barra.style.width=(100/n)+'%';barra.style.marginLeft=((i%n)*100/n)+'%';barra.style.transform='none';}}
+function avancar(){if(i>=n){i=0;ir(0,false);}i++;ir(i,true);marca();}
+function voltar(){if(i<=0){i=n;ir(n,false);}i--;ir(i,true);marca();}
+function rodar(){clearInterval(timer);if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;timer=setInterval(function(){if(!parado&&!document.hidden)avancar();},6000);}
+if(prox)prox.addEventListener('click',function(){avancar();rodar();});
+if(ant)ant.addEventListener('click',function(){voltar();rodar();});
+t.addEventListener('mouseenter',function(){parado=true;});
+t.addEventListener('mouseleave',function(){parado=false;});
+var espera;
+t.addEventListener('scroll',function(){clearTimeout(espera);espera=setTimeout(function(){var m=0,dif=1e9;for(var k=0;k<=n;k++){var x=Math.abs(pos(k)-t.scrollLeft);if(x<dif){dif=x;m=k;}}i=m;marca();},200);},{passive:true});
+ir(0,false);marca();rodar();
+})();
 </script>
 </body>
 </html>
