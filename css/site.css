@@ -266,7 +266,7 @@ footer .cols{grid-template-columns:1fr}
 .js header nav.aberto{display:block}
 .js header nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.5rem 1.5rem}
 .js header nav li a{display:block;padding:.95rem 0;font-size:1.05rem;border-bottom:1px solid rgba(255,255,255,.1)}
-.js header nav li a.btn{justify-content:center;margin-top:1.2rem;border-bottom:1px solid var(--bege)}
+.js header nav li a.btn{display:flex;justify-content:center;margin-top:1.2rem;border-bottom:1px solid var(--bege)}
 html:not(.js) .bar{flex-wrap:wrap}html:not(.js) nav ul{flex-wrap:wrap;gap:1rem;padding-bottom:1rem}}
 /* clientes */
 .cli .logo{height:180px;display:flex;align-items:center;justify-content:center;border:1px solid var(--linha);border-radius:14px;background:#fff;margin-bottom:1.5rem}
