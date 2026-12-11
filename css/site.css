@@ -251,6 +251,8 @@ footer .cols{grid-template-columns:1fr}
 .cli{flex:0 0 calc((100% - var(--g)*2)/3);scroll-snap-align:start;position:relative;border-top:1px solid var(--linha);padding-top:2rem}
 .cli::before{content:"";position:absolute;left:0;top:-1px;width:0;height:2px;background:var(--bege);transition:width .4s}
 .cli:hover::before{width:64px}
+.cli .logo{height:100px;display:flex;align-items:center;margin-bottom:1.5rem}
+.cli .logo i{display:block;flex:none;width:calc(var(--w)*.95px);height:calc(var(--h)*.95px);background:url(/1796327434515_image.png) no-repeat;background-size:calc(1363*.95px) auto;background-position:calc(var(--x)*-.95px) calc(var(--y)*-.95px);border-radius:4px}
 .cli h3{font-size:1.4rem;margin-bottom:.5rem}
 .cli p{color:var(--suave);font-size:1rem}
 .prog{margin-top:2.2rem;height:2px;background:var(--linha)}
@@ -269,9 +271,12 @@ footer .cols{grid-template-columns:1fr}
 .js header nav li a.btn{display:flex;justify-content:center;margin-top:1.2rem;border-bottom:1px solid var(--bege)}
 html:not(.js) .bar{flex-wrap:wrap}html:not(.js) nav ul{flex-wrap:wrap;gap:1rem;padding-bottom:1rem}}
 /* clientes */
-.cli .logo{height:180px;display:flex;align-items:center;justify-content:center;border:1px solid var(--linha);border-radius:14px;background:#fff;margin-bottom:1.5rem}
-.cli .logo img{max-width:72%;max-height:104px;width:auto;height:auto}
-.cli h3{text-align:center}
+#clientes .logo{height:180px;width:100%;display:flex;align-items:center;justify-content:center;border:1px solid var(--linha);border-radius:14px;overflow:hidden;background:#fff}
+#clientes .tile{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+#clientes .tile svg{display:block;max-width:92%;height:auto;overflow:hidden}
+#clientes .logo i{transform:scale(1.28)}
+#clientes .cli h3{text-align:center}
+@media (max-width:600px){#clientes .logo i{transform:scale(1.1)}}
 .mais-link{display:inline-block;margin:1.4rem 0 0 1.2rem;color:var(--menta);font-weight:600;font-size:.92rem}
 .sobre .lema{max-width:none}
 .sobre .duplafoto .f2{width:64%;height:42%}
