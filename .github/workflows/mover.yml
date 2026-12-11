@@ -1,0 +1,20 @@
+name: mover-nova-versao
+on:
+  push:
+    paths: ['.github/workflows/mover.yml']
+permissions:
+  contents: write
+jobs:
+  mover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          test -f site-nexus-nova-versao/index.html
+          cp -a site-nexus-nova-versao/. .
+          rm -rf site-nexus-nova-versao
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publica nova versao do site"
+          git push
