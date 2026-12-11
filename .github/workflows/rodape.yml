@@ -1,0 +1,17 @@
+name: rodape-crc
+on:
+  push:
+    paths: ['.github/workflows/rodape.yml']
+permissions:
+  contents: write
+jobs:
+  rodape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          find . -name '*.html' -exec sed -i 's#CNPJ 62.454.677/0001-57</span>#CNPJ 62.454.677/0001-57 | CRC/PR 086888-O/5</span>#' {} +
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Inclui o CRC no rodape"
+          git push
